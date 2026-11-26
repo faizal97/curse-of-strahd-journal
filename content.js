@@ -3,91 +3,100 @@ window.CAMPAIGN = {
   title: "Curse of Strahd",
   table: "Meja kita di Roll20",
   // ISO date-time of the next game, or null when it isn't set yet.
-  nextSession: "2026-11-05T21:00:00+07:00",
+  nextSession: null,
 
   // Which session each part was last checked against. Run `node check.mjs` after every update:
   // anything older than the latest session in `sessions` is reported as outdated.
-  lastUpdate: { session: 6, date: "22 Okt 2026" },
-  reviewed: { leftOff: 6, nextSteps: 6, teamwork: 6, reminders: 6, threads: 6, quest: 6, party: 6, npcs: 6 },
+  lastUpdate: { session: 8, date: "26 Nov 2026" },
+  reviewed: { leftOff: 8, nextSteps: 8, teamwork: 8, reminders: 8, threads: 8, quest: 8, party: 8, npcs: 8 },
 
   leftOff: {
-    session: 6,
-    text: "Pagi di Barovia. Kolyan sudah dimakamkan di gereja di atas bukit, tanpa satu mantra pun. Father Donavich, yang mengaku sudah dua minggu tidak tidur, hendak meminta sesuatu dari kita. Duff, Cha Garr, dan Ireena masih berdiri di gereja.",
-    quote: "Apa yang diminta Donavich?"
+    session: 8,
+    text: "Tengah hari, di depan toko Bildrath. Doru sudah mati di tangan Jayn. Ireena mendengar semuanya dan lari sambil menangis. Lalu lonceng gereja berdentang satu kali: Father Donavich menggantung dirinya di tali lonceng.",
+    quote: "Satu dentang, satu jiwa."
   },
 
   quest: {
     name: "Antar Ireena ke Vallaki dan temui Danica",
-    from: "Permintaan terakhir Kolyan agar Ireena dibawa ke tempat yang lebih aman. Ismark menyuruh kita menemui Danica di Vallaki, sekitar 14 jam jalan kaki."
+    from: "Permintaan terakhir Kolyan agar Ireena dibawa ke tempat yang lebih aman. Ismark menyuruh kita menemui Danica di Vallaki, sekitar 14 jam jalan kaki. Setelah kematian Doru dan Donavich, Ireena marah pada kita, jadi kita perlu bicara dengannya dulu."
   },
 
   // What the table could do next, grouped by when. Only uses what we've seen at the table.
   nextSteps: [
     {
-      when: "Di awal sesi berikutnya, di gereja",
+      when: "Di awal sesi berikutnya, di depan toko Bildrath",
       steps: [
-        "Dengarkan permintaan Father Donavich sampai selesai sebelum menjawab. Tanya apa imbalannya, dan apa risikonya.",
-        "Tanya kenapa ia tidak bisa tidur selama dua minggu. Pakai Insight untuk melihat apakah ia menyembunyikan sesuatu.",
-        "Doakan makam Kolyan, karena ia dimakamkan tanpa mantra. Duff dan Cha Garr bisa melakukannya.",
-        "Tanya Donavich tentang Seriach, Sykane, dan Zantras, tentang Danica, dan minta air suci untuk perjalanan.",
-        "Duff tetap di sebelah Ireena selama di gereja."
+        "Pastikan Jayn aman. Ia pingsan sekitar satu jam. Medicine DC 10 bisa membangunkannya lebih cepat. Siapa yang membawanya dari gereja belum dicatat.",
+        "Ambil imbalan dari Bildrath untuk Doru. Tanya juga apa yang ia tahu tentang pedagang perempuan yang membawa Doru ke utara, dan apa yang ada di sana.",
+        "Putuskan bersama: apakah kita memberi tahu Ismark soal Doru dan Donavich, dan siapa yang bicara. Donavich meminta kita tidak melaporkannya, tapi ia sudah meninggal.",
+        "Kembali ke gereja: turunkan jasad Donavich, dan putuskan apa yang dilakukan dengan jasad Doru di ruang bawah tanah."
+      ]
+    },
+    {
+      when: "Soal Ireena",
+      steps: [
+        "Cari Ireena. Ia teman Doru sejak kecil dan mendengar semuanya dari balik pintu. Dengarkan dulu, jangan membela diri.",
+        "Gambar di kalung Doru dibuat oleh Ireena. Kalung itu masih ada di gereja bersama Donavich. Pertimbangkan untuk memberikannya kepada Ireena.",
+        "Jayn sebaiknya tidak ikut bicara dulu. Ireena tahu siapa yang membunuh Doru.",
+        "Baru setelah itu bicara soal Vallaki. Ia sejak awal tidak ingin pergi, dan sekarang alasannya bertambah."
       ]
     },
     {
       when: "Sebelum berangkat ke Vallaki",
       steps: [
-        "Bicara dengan Ireena. Ia sebenarnya tidak ingin pergi. Tanyakan alasannya dan jawab alasan itu, jangan memaksanya.",
-        "Putuskan apakah Ismark ikut atau tetap memimpin desa.",
+        "Istirahat dulu. Duff tinggal 11 dari 25 HP, Jayn pingsan, dan slot mantra Duff dan Cha Garr sudah terpakai.",
         "Temui Mary: nama anaknya, ciri-cirinya, dan sejak kapan hilang, supaya gagak tahu apa yang dicari.",
         "Baca surat jalan dari meja Kolyan bersama-sama, dan catat siapa yang menyimpannya.",
-        "Tanya Dan Garr: dari ketiga nama itu, siapa yang menginginkan jiwa, siapa yang menginginkan kepala, dan siapa sang kingmaker?",
-        "Belanja di toko Bildrath: ransum (juga untuk Ireena dan gagak), bedroll dan waterskin untuk Jayn, bolt untuk Dan Garr, air suci, minyak lampu. Tanyakan kuda atau gerobak."
-      ]
-    },
-    {
-      when: "Di jalan ke Vallaki",
-      steps: [
-        "Berangkat sepagi mungkin. 14 jam jalan kaki berarti setidaknya satu malam di jalan.",
-        "Biarkan gagak terbang di depan untuk mengintai, dan beri makan setiap hari.",
-        "Berkemah sebelum gelap. Api unggun, obor, dan jaga malam berdua-dua. Dan Garr jangan berjaga sendirian.",
-        "Formasi: Bromli di depan, Duff di sebelah Ireena, Jayn dan Cha Garr di tengah, Dan Garr mengintai."
+        "Tanya Dan Garr: dari Seriach, Sykane, dan Zantras, siapa yang menginginkan jiwa, siapa yang menginginkan kepala, dan siapa sang kingmaker?",
+        "Belanja di toko Bildrath, sekarang ia di pihak kita: ransum (juga untuk Ireena dan gagak), bedroll dan waterskin untuk Jayn, bolt untuk Dan Garr, minyak lampu. Tanyakan kuda atau gerobak.",
+        "Berangkat sepagi mungkin. 14 jam jalan kaki berarti setidaknya satu malam di jalan. Berkemah sebelum gelap, jaga malam berdua-dua."
       ]
     }
   ],
 
   // Who to lean on for what, from everyone's character sheet.
   teamwork: [
-    { need: "Melawan mayat hidup", who: "Cha Garr memakai Turn Undead dan Sacred Flame. Duff memakai Divine Smite, 3d8 radiant melawan mayat hidup." },
+    { need: "Melawan mayat hidup", who: "Duff memakai Divine Smite, 3d8 radiant melawan mayat hidup. Satu tebasan ke Doru mencapai 24 damage. Cha Garr memakai Turn Undead dan Sacred Flame." },
     { need: "Melawan iblis (fiend)", who: "Duff memakai Turn the Faithless untuk mengusir fey dan iblis dalam 30 ft dan membuka wujud aslinya. Divine Smite juga 3d8 melawan iblis." },
     { need: "Merasakan yang tak terlihat", who: "Duff memakai Divine Sense: mayat hidup, iblis, celestial, dan tempat yang suci atau dinodai dalam 60 ft." },
-    { need: "Ada yang tumbang", who: "Cha Garr memakai Healing Word dari jarak 60 ft sebagai bonus action. Duff memakai Lay on Hands, 15 HP per istirahat panjang." },
+    { need: "Ada yang tumbang", who: "Cha Garr memakai Healing Word dari jarak 60 ft sebagai bonus action. Duff memakai Lay on Hands, 15 HP per istirahat panjang. Tanpa sihir: Medicine DC 10." },
+    { need: "Sneak Attack Jayn", who: "Berdiri di sebelah musuh yang diserang Jayn. Teman dalam 5 ft dari musuh sudah cukup untuk Sneak Attack. Mengapit musuh juga memberi +2 untuk kena (house rule)." },
     { need: "Menjaga Ireena", who: "Duff berdiri di sebelahnya (AC 18, Sentinel). Cha Garr bisa menutup jalan dengan Spike Growth." },
     { need: "Diserang panah dari jauh", who: "Dan Garr bisa menangkis panah dengan Deflect Missiles dan paling cepat mengejar pemanah." },
     { need: "Pintu terkunci atau jebakan", who: "Jayn. Thieves' tools dan Sleight of Hand +7." },
     { need: "Bicara dengan gagak", who: "Cha Garr merapal Speak with Animals sebagai ritual, 10 menit, tanpa memakai slot mantra. Duff juga bisa, tapi memakai slot." },
     { need: "Bertarung dalam gelap", who: "Bromli, Cha Garr, dan Dan Garr punya darkvision. Jayn dan Duff butuh obor." },
-    { need: "Belanja di toko Bildrath", who: "Gabungan emas kita sekitar 410 gp menurut sheet: Bromli 130, Duff 110, Dan Garr 100, Jayn 60, Cha Garr 10." }
+    { need: "Bicara dan membujuk", who: "Duff, Persuasion +5. Cha Garr bisa menambah Guidance (+1d4). Yang lain bisa membantu supaya lemparannya dapat advantage." },
+    { need: "Belanja di toko Bildrath", who: "Gabungan emas kita sekitar 410 gp menurut sheet: Bromli 130, Duff 110, Dan Garr 100, Jayn 60, Cha Garr 10. Imbalan untuk Doru belum diambil." }
   ],
 
   // Things the table tends to forget.
   reminders: [
-    "Seriach (hellhound), Sykane (di balik cermin), dan Zantras ada di sekitar ruangan jasad Kolyan. Satu menginginkan jiwa, satu menginginkan kepala, satu adalah kingmaker. Mereka dari domain yang sama tapi saling bermusuhan. Jangan terima tawaran apa pun dari mereka.",
-    "Sejak pagi ini, Duff selalu merasa ada yang mengawasinya.",
-    "Kolyan dimakamkan tanpa mantra atau berkat apa pun.",
-    "Father Donavich sangat kelelahan dan belum tidur dua minggu.",
-    "Gagak sekarang ikut kita selama diberi makan. Bawa daging atau ransum ekstra.",
-    "Yang menabrak jendela di sesi 4 bukan burung. Gagak melihat sesuatu malam itu.",
+    "Doru sudah mati, dibunuh Jayn. Father Donavich menggantung diri setelahnya. Kata DM, keduanya akan berdampak ke cerita nanti.",
+    "Ireena teman Doru sejak kecil, dan ia mendengar semuanya. Ia marah pada kita, walau belum tentu menyalahkan kita sepenuhnya.",
+    "Bildrath sekarang di pihak kita. Ia bisa memberi imbalan dan informasi.",
+    "Belum ada istirahat panjang sejak pagi. Duff 11 dari 25 HP, Jayn pingsan sampai sekitar satu jam lagi.",
+    "Hubungan Cha Garr dengan Sylvanus terasa tipis, seperti dijauhkan. Rasanya sama dengan saat ia melihat cermin.",
+    "Gereja tidak lagi dinodai, tapi juga tidak diberkati. Lathander hanya melihat dari jauh.",
+    "Seriach (hellhound), Sykane (di balik cermin), dan Zantras ada di sekitar ruangan jasad Kolyan. Satu menginginkan jiwa, satu menginginkan kepala, satu adalah kingmaker. Jangan terima tawaran apa pun dari mereka.",
+    "Duff selalu merasa ada yang mengawasinya.",
+    "House rule: menyiramkan air suci ke musuh memakai action (improvised attack), bukan bonus action.",
+    "House rule: mengapit musuh (flanking) memberi +2 untuk kena.",
+    "Divine Smite bukan mantra. Duff boleh memakai Divine Smite dan mantra bonus action seperti Shield of Faith di giliran yang sama.",
+    "Gagak ikut kita selama diberi makan. Bawa daging atau ransum ekstra.",
     "Vallaki 14 jam jalan kaki. Kita pasti bermalam di jalan.",
-    "Ireena sebenarnya tidak ingin meninggalkan desa.",
-    "Serigala di sini tidak gentar pada api. Jangan mengandalkan obor untuk mengusir mereka.",
-    "Pemanah tanpa daging di jarinya masih berkeliaran di sekitar hutan.",
-    "Gerbang hanya terbuka bagi yang sudah diklaim kabut. Jalan pulang mungkin tidak ada.",
-    "Semalam dihitung istirahat panjang. Semua HP dan slot mantra kembali penuh, tapi Duff sudah memakai 1 dari 4 Divine Sense pagi ini."
+    "Serigala di sini tidak gentar pada api, dan pemanah tanpa daging di jarinya masih berkeliaran di hutan."
   ],
 
   threads: [
-    "Apa yang ingin diminta Father Donavich setelah pemakaman?",
-    "Kenapa Donavich tidak bisa tidur selama dua minggu?",
+    "Siapa pedagang perempuan yang membawa Doru dan anak-anak muda desa ke utara? Jayn mengenalinya sebagai rivalnya.",
+    "Apa yang ada di utara, dan makhluk apa yang menggigit lengan Doru berkali-kali?",
+    "Apa maksud kata-kata terakhir Doru: stop, please, father?",
+    "Kenapa doa Donavich tidak lagi didengar Lathander, dan kenapa orang-orang yang ia doakan justru bermimpi buruk?",
+    "Siapa atau apa yang menjauhkan Sylvanus dari Cha Garr?",
+    "Bagaimana sikap Ireena pada kita sekarang? Apakah ia masih mau ke Vallaki?",
+    "Apakah kita memberi tahu Ismark tentang Doru dan Donavich?",
+    "Apa imbalan dan informasi yang akan diberikan Bildrath?",
     "Siapa Seriach, Sykane, dan Zantras? Mana yang menginginkan jiwa, mana yang menginginkan kepala, dan siapa sang kingmaker?",
     "Siapa yang terus mengawasi Duff, dan apakah ia sama dengan penulis jurnal ini?",
     "Siapa Danica di Vallaki? Apakah ia salah satu dari dua pendeta kuat yang disebut?",
@@ -95,11 +104,9 @@ window.CAMPAIGN = {
     "Apa yang dilihat gagak malam itu, dan apa yang sebenarnya menabrak jendela di sesi 4?",
     "Apa isi surat jalan dari meja Kolyan, siapa yang menyimpannya, dan nama siapa yang dikenali salah satu dari kita?",
     "Siapa anak di balik jendela, dan kenapa ia hanya memanggil Cha Garr untuk mencari papanya?",
-    "Apakah yang meminta Bromli membuka pintu semalam benar-benar Ireena dan Ismark?",
+    "Apakah yang meminta Bromli membuka pintu malam itu benar-benar Ireena dan Ismark?",
     "Di mana pedang cadangan hadiah dari Kolyan?",
-    "Kenapa Ireena sebenarnya tidak ingin pergi?",
     "Kenapa mayat hidup itu hanya mengincar Kolyan?",
-    "Kenapa serigala-serigala itu tidak gentar pada api?",
     "Kenapa para wanita Vistani membenci Ismark?"
   ],
 
@@ -108,16 +115,16 @@ window.CAMPAIGN = {
       note: "Si pemabuk yang datang lewat gerbang. Dari keluarga penambang Gold and Hammer Company. Berjaga sendirian di giliran ketiga, mencegah Ireena membuka pintu depan pagi itu.",
       role: "Pemukul utama. Rage dan greataxe. Bisa melihat dalam gelap." },
     { id: "cha-garr", short: "Cha Garr", name: "Cha Garr", img: "img/cha-garr.webp", cls: "Half-Elf · Cleric 3 (Nature Domain)",
-      note: "Si ulama yang merasakan sihir tua di batu-batu Barovia. Anak di balik jendela hanya bicara padanya. Melihat sosok besar di belakangnya lewat cermin di ruangan jasad Kolyan.",
+      note: "Si ulama yang merasakan sihir tua di batu-batu Barovia. Anak di balik jendela hanya bicara padanya. Melihat sosok besar di belakangnya lewat cermin di ruangan jasad Kolyan. Satu-satunya yang membaca kata-kata terakhir Doru. Di gereja Lathander, ia merasakan Sylvanus dijauhkan darinya.",
       role: "Penyembuh dan pengusir mayat hidup. Turn Undead, Healing Word, Spike Growth, bisa bicara dengan hewan." },
     { id: "dan-garr", short: "Dan Garr", name: "Dan Garr", img: "img/dan-garr.webp", cls: "Half-Elf · Monk 3 (Way of the Open Hand)",
-      note: "Si biarawan yang seolah sudah berdamai dengan kematian. Mendengar sesuatu menabrak jendela di sesi 4. Tahu sedikit tentang Seriach, Sykane, dan Zantras.",
+      note: "Si biarawan yang seolah sudah berdamai dengan kematian. Mendengar sesuatu menabrak jendela di sesi 4. Tahu sedikit tentang Seriach, Sykane, dan Zantras. Orang yang ditanya Father Donavich soal dosa seorang ayah.",
       role: "Paling cepat (40 ft). Deflect Missiles untuk menangkis panah. Bisa melihat dalam gelap." },
     { id: "jayn", short: "Jayn", name: "Jayn Azza", img: "img/jayn.webp", cls: "Halfling · Rogue 3 (Thief)",
-      note: "Si pencuri yang tak percaya siapa pun. Berlari sendirian ke gereja mencari air suci. Membobol kunci meja Kolyan.",
+      note: "Si pencuri yang tak percaya siapa pun. Membobol kunci meja Kolyan. Membunuh Doru demi imbalan Bildrath, lalu sengaja melukai diri sampai pingsan.",
       role: "Kunci, jebakan, menyelinap. Sneak Attack. Butuh cahaya, tidak punya darkvision." },
     { id: "duff", short: "Duff", name: "Duff Tareezy", img: "img/duff.webp", cls: "Human · Paladin 3 (Oath of the Ancients)",
-      note: "Paladin Evergreen Dawn. Bergabung di malam panjang itu. Divine Sense-nya menemukan tiga nama di ruangan jasad Kolyan, dan sejak itu ia selalu merasa diawasi.",
+      note: "Paladin Evergreen Dawn. Bergabung di malam panjang itu. Divine Sense-nya menemukan tiga nama di ruangan jasad Kolyan, dan sejak itu ia selalu merasa diawasi. Hampir tumbang melawan Doru, lalu membalas dengan Divine Smite 24 damage.",
       role: "Pelindung Ireena. AC 18, Sentinel, Divine Smite, Lay on Hands, Turn the Faithless." }
   ],
 
@@ -219,6 +226,48 @@ Kita mendengar ada dua pendeta kuat, satu di Vallaki dan satu di Krezk (ejaan be
 Duff memberi makan gagak. Gagak itu melihat sesuatu malam itu, tapi tidak melihat burung apa pun menabrak jendela. Kita menitipkan pencarian anak Mary, warga desa yang menangis semalaman. Gagak itu akan menemani kita selama diberi makan.
 
 Duff, Cha Garr, dan Ireena pergi ke gereja di atas bukit. Father Donavich memakamkan Kolyan tanpa merapal mantra apa pun. Ia tampak sangat kelelahan dan mengaku sudah dua minggu tidak tidur. Setelah pemakaman, ia hendak meminta sesuatu dari kita.`
+    },
+    {
+      n: 7, date: "", title: "Tawaran Bildrath", lang: "id", fromTable: true,
+      text: `Jurnal belum menulis sesi ini, dan tidak ada rekamannya. Ini yang diingat meja kita.
+
+Kita mampir ke toko Bildrath. Bildrath menawarkan uang kalau kita mau membunuh Doru, putra Father Donavich. Father Donavich sendiri meminta kita membantu anaknya.
+
+Kita pergi ke gereja di atas bukit, turun ke ruang bawah tanahnya, dan bertarung dengan Doru di sana. Besar imbalan yang dijanjikan Bildrath belum dicatat.`
+    },
+    {
+      n: 8, date: "26 Nov 2026", title: "Satu Dentang Lonceng", lang: "id", fromTable: true,
+      text: `Jurnal belum menulis sesi ini. Ini ditulis dari rekaman sesi.
+
+Pertarungan di ruang bawah tanah gereja berlanjut. Dalam satu giliran, cakar dan gigitan Doru (satu di antaranya kritis) membuat HP Duff tinggal 3 dari 25. Cha Garr menyembuhkannya dengan Healing Word sampai 11.
+
+Hanya Cha Garr yang melihat bibir Doru bergerak. Pita suaranya sudah rusak, tapi mulutnya membentuk tiga kata: stop, please, father.
+
+Jayn menyelinap ke sisi Doru, menusuk kakinya dengan Sneak Attack, lalu mundur dengan Cunning Action. Duff menebas dengan longsword dan Divine Smite, 24 damage radiant, lalu memasang Shield of Faith pada dirinya. Doru berhasil menghindari Sacred Flame Cha Garr. Cakar dan gigitannya berikutnya hanya mengenai baju zirah Duff, meninggalkan cairan hitam dari ludahnya. Di atas, Father Donavich berlari ke tengah gereja dan menutup pintu depan. Dan Garr mencoba memancing Doru, tapi Doru hanya menatapnya jijik. Bromli menebas dengan greataxe dari posisi mengapit.
+
+Terakhir, Jayn, dengan dua dagger yang sudah dibasuh air suci, menusuk mata dan leher Doru. Doru mati. Jayn memilih membunuhnya, bukan membuatnya pingsan, demi imbalan dari Bildrath.
+
+Darah Doru berwarna cokelat dan berbau amis, bukan busuk seperti mayat hidup yang kita lawan sebelumnya. Dari lehernya jatuh sebuah kalung: simbol suci Lathander, dewa yang disembah ayahnya, dengan tali sutra mahal yang sudah usang karena sering digenggam. Di dalamnya ada gambar Doru bersama Father Donavich, dengan gereja di belakang mereka. Gayanya sama dengan gambar-gambar di rumah Ismark: Ireena yang menggambarnya.
+
+Jayn sengaja melukai dirinya sendiri supaya kita bisa bilang kita diserang. Lukanya terlalu dalam, dan ia pingsan. Ia akan sadar sendiri dalam satu jam.
+
+Cha Garr memeriksa jasad Doru. Tubuhnya masih segar, beda dengan mayat hidup yang busuk sebelumnya, walau keduanya sama-sama mayat hidup. Yang terjadi padanya biologis, bukan sihir. Lengannya penuh bekas gigitan, dari pergelangan sampai beberapa senti ke atas. Dari lehernya Cha Garr menarik sepotong kulit moose, sedikit yang sempat ia makan. Cha Garr juga merasakan gereja ini tidak lagi dinodai, tapi juga tidak diberkati. Lathander seolah hanya melihat dari jauh. Dan Father Donavich belum pernah merapal satu mantra pun.
+
+Di atas, Donavich duduk di samping altar, menghadap pintu yang tertutup. Kita membaringkan Jayn di bangku. Donavich berdoa dua kali kepada Lathander agar Jayn disembuhkan, dan dua kali tidak terjadi apa-apa. Cha Garr mengajaknya berdoa bersama dengan doa Sylvanus, dan Healing Word-nya bekerja. Tapi hubungannya dengan Sylvanus terasa tipis, seperti harus melewati banyak terowongan untuk sampai. Rasanya sama dengan saat ia melihat cermin: dewanya seperti dijauhkan darinya.
+
+Kita mengembalikan kalung itu. Air mata Donavich membersihkan darah hitam di kalungnya. Lalu ia mengaku. Setahun lalu ia membiarkan Doru pergi ke utara bersama beberapa anak muda desa, ikut pemberontakan yang dibawa seorang pedagang. Mereka disergap makhluk malam dan semuanya mati. Hanya Doru yang pulang, dan Donavich menyembunyikannya di ruang bawah tanah. Ia bertanya pada Dan Garr: kalau Tuhan menawarkan dosa orang tua atau anakmu dipindahkan kepadamu, apa yang akan kamu lakukan? Dan Garr menjawab bahwa ini bukan salahnya, tapi salah makhluk-makhluk di tempat yang Doru datangi.
+
+Lalu kita semua melihat sebuah penglihatan. Doru kecil bermain di sawah yang sekarang sudah mati, bersama Ireena dan Parriwimple yang sudah besar sejak kecil, sementara Donavich, yang waktu itu masih kurus, mengawasi dari jauh. Ireena menggambar di tengah sawah. Mereka tumbuh dewasa. Lalu Doru setahun lalu: desa ini tidak pernah maju, sawah mati, hutan tidak memberi apa-apa, kita tidak bisa dibandingkan dengan Krezk, kita harus melakukan sesuatu yang besar. Kolyan menahan Ireena agar tidak ikut. Ismark mencoba menghentikan Doru. Donavich tidak sanggup melarang anaknya. Seorang pedagang perempuan, ditemani orang Vistani dan seorang pelayan laki-laki, berangkat bersama Doru ke utara. Jayn mengenalinya sebagai rivalnya. Doru tersenyum lebar, tapi kecewa karena Ireena tidak ikut.
+
+Donavich bercerita bahwa semuanya memburuk sejak istrinya meninggal. Doa-doanya tidak lagi bekerja, dan orang-orang yang ia doakan justru bermimpi buruk. Keputusasaannya berubah jadi marah: kenapa bukan Kolyan, Ismark, atau Bildrath? Cha Garr dan yang lain mencoba menenangkannya, mengajaknya beristirahat dan bersama-sama melawan kegelapan di desa ini. Bujukan kita (16, butuh 18) tidak cukup.
+
+Ia menawarkan sekantong 100 gp, uang donasi warga Barovia saat mereka masih percaya pada gereja. Kita menolak dan memintanya menyimpan uang itu untuk membangun Barovia saat cahaya datang. Donavich bilang ia tahu apa yang kita lakukan di bawah, dan menghormatinya. Kalau kita mau melaporkannya pada Ismark, ia akan menerima, tapi ia berharap kita tidak melakukannya. Lalu ia meminta kita pergi.
+
+Saat Cha Garr membuka pintu depan, Ireena berdiri di sana. Ia sudah mendengar semuanya. Ia menangis, menyebut nama Doru, minta maaf, lalu lari ke arah desa. Donavich tersenyum pada kita, senyum perpisahan.
+
+Sekitar lima menit kemudian, kira-kira tengah hari, kita tiba di depan toko Bildrath. Lonceng gereja berdentang satu kali, terdengar ke seluruh desa. Father Donavich menggantung dirinya dengan tali sutra di mekanisme lonceng. Tali itu sudah tersedia di sudut gereja, dan kita bisa saja melihatnya.
+
+Kata DM, membunuh Doru adalah pilihan besar yang akan berdampak ke cerita nanti, begitu juga kematian Donavich. Bildrath akan senang mendengar kabar ini, dan bisa memberi kita imbalan dan informasi. Ireena adalah teman Doru. Ia sekarang marah pada kita, walau belum tentu menyalahkan kita sepenuhnya.`
     }
   ],
 
@@ -226,11 +275,13 @@ Duff, Cha Garr, dan Ireena pergi ke gereja di atas bukit. Father Donavich memaka
     { name: "Kolyan Indirovich", role: "Burgomaster desa Barovia", status: "dead", fate: "Gugur mempertahankan desa, sesi 2. Dimakamkan di gereja di atas bukit, sesi 6.", img: "img/kolyan.png",
       text: "Ayah Ismark dan Ireena. Ahli pedang dan panah yang setia pada Dewa Morninglord. Ia menyelamatkan kita dari kepungan serigala, lalu gugur mempertahankan desa. Ia meminta agar Ireena dibawa ke tempat yang lebih aman. Ia dimakamkan tanpa mantra atau berkat, dan sesuatu tampaknya tertarik pada jasadnya." },
     { name: "Ireena Kolyana", role: "Putri Kolyan", img: "img/ireena.webp",
-      text: "Adik Ismark. Ia menyaksikan ayahnya mati dan tetap berdiri tegak. Lebih suka pedangnya sendiri, yang ia pakai sejak kecil. Akan kita antar ke Vallaki, walau dalam hatinya ia tidak ingin pergi." },
+      text: "Adik Ismark. Ia menyaksikan ayahnya mati dan tetap berdiri tegak. Lebih suka pedangnya sendiri, yang ia pakai sejak kecil. Teman masa kecil Doru, dan ia yang menggambar Doru bersama ayahnya. Mendengar semuanya dari balik pintu gereja, lalu lari sambil menangis. Sekarang marah pada kita. Akan kita antar ke Vallaki, walau dalam hatinya ia tidak ingin pergi." },
     { name: "Ismark Kolyanovich", role: "Putra Kolyan, kini kepala keluarga", img: "img/ismark.webp",
       text: "Melucu untuk menutupi rasa takutnya. Bukan petarung terbaik, tapi rela melakukan apa saja demi Ireena. Biasa memakai pedang keluarga Indirovich. Menyuruh kita menemui Danica di Vallaki, dan ingin memeriksa keadaan desa." },
-    { name: "Father Donavich", role: "Pendeta gereja di atas bukit", img: "img/donavich.png", token: true,
-      text: "Memakamkan Kolyan tanpa merapal mantra apa pun. Sangat kelelahan, mengaku sudah dua minggu tidak tidur. Hendak meminta sesuatu dari kita setelah pemakaman. (Ejaan nama belum pasti.)" },
+    { name: "Father Donavich", role: "Pendeta Lathander di gereja di atas bukit", status: "dead", fate: "Menggantung diri di tali lonceng gerejanya, sesi 8.", img: "img/donavich.png", token: true,
+      text: "Ayah Doru. Menyembunyikan Doru di ruang bawah tanah gereja setelah anaknya pulang dari utara, dan meminta kita membantu anaknya. Doanya tidak lagi didengar, dan ia tidak pernah merapal mantra. Mengaku membiarkan Doru pergi, menolak bujukan kita, dan menawarkan 100 gp donasi warga yang kita tolak. Meminta kita tidak melaporkannya pada Ismark." },
+    { name: "Doru", role: "Putra Father Donavich", status: "dead", fate: "Dibunuh Jayn di ruang bawah tanah gereja, sesi 8.",
+      text: "Teman masa kecil Ireena dan Parriwimple. Setahun lalu pergi ke utara bersama anak-anak muda desa, ikut pemberontakan yang dibawa seorang pedagang. Hanya ia yang pulang, sebagai mayat hidup yang tubuhnya masih segar, dengan banyak bekas gigitan di lengan. Kata terakhirnya, tanpa suara: stop, please, father." },
     { name: "Danica", role: "Di Vallaki, belum kita temui",
       text: "Ismark menyuruh kita menemuinya di Vallaki. Belum diketahui siapa dia, dan apakah dia salah satu dari dua pendeta kuat yang disebut." },
     { name: "Mary", role: "Warga desa Barovia",
@@ -239,10 +290,12 @@ Duff, Cha Garr, dan Ireena pergi ke gereja di atas bukit. Father Donavich memaka
       text: "Meminta daging untuk gagak berbulu biru di sesi 4. Sekarang ikut bersama kita selama diberi makan. Melihat sesuatu malam itu, tapi bukan burung yang menabrak jendela." },
     { name: "Seriach, Sykane, dan Zantras", role: "Tiga kehadiran yang ditangkap Divine Sense",
       text: "Ditemukan di ruangan jasad Kolyan. Seriach adalah hellhound, Sykane berada di balik cermin. Satu menginginkan jiwa, satu menginginkan kepala, satu adalah kingmaker. Berasal dari domain yang sama tapi saling bermusuhan." },
+    { name: "Pedagang perempuan", role: "Rival Jayn, belum kita temui di Barovia",
+      text: "Muncul dalam penglihatan di gereja. Ditemani orang Vistani dan seorang pelayan laki-laki, ia membawa Doru dan anak-anak muda desa ke utara setahun lalu. Namanya belum dicatat." },
     { name: "Bildrath Cantemir", role: "Pemilik toko", img: "img/bildrath.webp",
-      text: "Pemilik toko serba ada di desa, mengisi dagangannya dengan barang dari mayat. Baginya, yang hidup berhak mengambil apa pun yang ditinggalkan orang mati. Licik dalam tawar-menawar dan meraup untung dari kepanikan warga." },
+      text: "Pemilik toko serba ada di desa, mengisi dagangannya dengan barang dari mayat. Baginya, yang hidup berhak mengambil apa pun yang ditinggalkan orang mati. Licik dalam tawar-menawar dan meraup untung dari kepanikan warga. Membayar kita untuk membunuh Doru. Sekarang di pihak kita, dan bisa memberi imbalan dan informasi." },
     { name: "Parriwimple", role: "Sepupu Bildrath", img: "img/parriwimple.webp",
-      text: "Besar, kuat, dan pendiam. Baru bergerak kalau disuruh, dan menuruti Bildrath nyaris tanpa bertanya, sering tanpa tahu alasannya." },
+      text: "Besar, kuat, dan pendiam. Baru bergerak kalau disuruh, dan menuruti Bildrath nyaris tanpa bertanya, sering tanpa tahu alasannya. Teman bermain Doru dan Ireena sejak kecil." },
     { name: "Alenka", role: "Vistani, Blood of the Vine", img: "img/alenka.webp",
       text: "Salah satu dari tiga wanita yang menyambut kita di kedai dengan cerita dan aroma manis. Tidak suka pada Ismark maupun Bildrath." },
     { name: "Mirabel", role: "Vistani, Blood of the Vine", img: "img/mirabel.webp",

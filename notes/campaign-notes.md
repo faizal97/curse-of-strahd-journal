@@ -130,3 +130,22 @@ Bromli took the third watch alone. Ireena came down the stairs and talked to him
 
 ### Session 6 (22/10/2026), no journal entry yet; see [session6-log.md](session6-log.md)
 Ireena tapped Bromli; long rest; mirror figure; Divine Sense found Seriach (hellhound), Sykane (behind the mirror), Zantras; Duff always feels watched; Danica in Vallaki (14 h on foot); taking Ireena, who doesn't want to go; the crow is a companion; Mary's missing child; Kolyan buried by Father Donavich with no spell; Donavich hasn't slept for 2 weeks and wants to ask something. Session ended there.
+
+## Session 7 (from table memory, no recording)
+- Bildrath offered money to kill Doru (Father Donavich's son). Donavich asked us to help his son.
+- Went to the church, down to the basement, fought Doru.
+
+## Session 8 (26 Nov 2026, from the session recording)
+- Duff dropped to 3/25 (claw + bite, one crit). Cha Garr Healing Word +8 -> 11. Duff: longsword + Divine Smite 24 radiant, Shield of Faith on self.
+- Only Cha Garr (Perception 22) read Doru's silent words: "stop", "please", "father".
+- Jayn killed Doru (holy-water daggers, eyes and throat) for Bildrath's reward. Then cut herself on purpose: 0 HP, unconscious 1 hour (no death saves, Medicine DC 10 to wake).
+- Doru: fresh body (not rotten), biological not magic, many bite marks on the forearm, bit of moose hide in his throat. Necklace: Lathander holy symbol, worn silk cord, drawing of Doru + Donavich by Ireena.
+- Church: no longer desecrated, not blessed; Lathander watches from afar. Donavich never casts spells; two prayers to heal Jayn failed. Cha Garr's Sylvanus link feels thin, "distanced", same as at the mirror.
+- Donavich's confession: a year ago let Doru go north with village youths in a rebellion led by a merchant; ambushed by night creatures, only Doru returned; hid him in the basement. Exhaustion level 2. Wife died, prayers stopped working, people he prays for have nightmares.
+- History vision: Doru, Ireena and young Parriwimple played in the now-dead fields; Kolyan held Ireena back; Ismark tried to stop Doru; a merchant woman with Vistani and a male servant (Jayn's rival) led them north. Doru mentioned Krezk.
+- Persuasion 16 vs DC 18 failed. Donavich offered 100 gp of donations; we refused. He asked us not to report him to Ismark.
+- Ireena overheard everything at the front door, cried "Doru", ran to the village.
+- ~noon, outside Bildrath's: bell rang once. Donavich hanged himself with the silk rope on the bell mechanism.
+- DM rulings: Divine Smite is not a spell (can pair with bonus-action spell); holy water at an enemy = action (improvised attack); flanking +2 to hit; Ready action uses action + reaction; unequipped Roll20 weapons don't show in combat.
+- DM: killing Doru and Donavich's death will matter later. Bildrath is now friendly (rewards, info). Ireena is upset with us. Ireena and Ismark are nominal Lathander worshippers. Sylvanus and Lathander are indifferent to each other.
+- Next session date: not set.

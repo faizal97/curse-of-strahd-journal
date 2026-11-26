@@ -1,8 +1,8 @@
 // Inventory, from each player's Roll20 sheet. Update after every session.
 // Each item: [name, quantity, optional note]
 window.INVENTORY = {
-  updated: "22 Okt 2026, setelah sesi 6 (emas dan barang belum berubah sejak sheet Roll20)",
-  asOf: 6,
+  updated: "26 Nov 2026, setelah sesi 8 (emas belum berubah: 100 gp dari Donavich kita tolak, imbalan Bildrath belum diambil)",
+  asOf: 8,
 
   // Quest items and things the whole party should know about
   shared: [
@@ -10,8 +10,10 @@ window.INVENTORY = {
     { item: "Barang lain dari meja Kolyan", holder: "Belum dicatat", note: "Jurnal menyebut ada barang lain yang disembunyikan. Catat apa saja isinya." },
     { item: "Pedang keluarga Indirovich", holder: "Ismark", note: "Pedang yang biasa dipakai Ismark." },
     { item: "Pedang cadangan, hadiah dari Kolyan", holder: "Belum dicatat", note: "Belum diketahui di mana sekarang." },
-    { item: "Air suci dari gereja", holder: "Jayn", note: "Jumlahnya belum dicatat. Bisa juga diminta dari Father Donavich." },
-    { item: "Makanan untuk gagak", holder: "Siapa saja", note: "Gagak ikut kita selama diberi makan. Duff sudah memberinya makan pagi ini. Bawa daging atau ransum ekstra." }
+    { item: "Air suci dari gereja", holder: "Jayn dan Bromli", note: "Jayn membasuh kedua dagger-nya dengan air suci melawan Doru. Bromli masih membawa air suci di waterskin. Sisa jumlahnya belum dicatat." },
+    { item: "Imbalan dari Bildrath untuk Doru", holder: "Belum diambil", note: "Doru sudah mati. Jumlahnya belum dicatat." },
+    { item: "Kalung simbol suci Lathander milik Doru", holder: "Di gereja, bersama jasad Donavich", note: "Berisi gambar Doru dan ayahnya, buatan Ireena. Kita kembalikan ke Donavich sebelum ia meninggal." },
+    { item: "Makanan untuk gagak", holder: "Siapa saja", note: "Gagak ikut kita selama diberi makan. Bawa daging atau ransum ekstra." }
   ],
 
   people: {
@@ -36,7 +38,7 @@ window.INVENTORY = {
     "dan-garr": {
       gp: 100,
       items: [
-        ["Light crossbow", 1, "Tidak ada bolt di inventory"], ["Dart", 11, "Senjata lempar"], ["Mace", 1],
+        ["Light crossbow", 1, "Tidak ada bolt di inventory"], ["Dart", 11, "Senjata lempar"], ["Mace", 1, "Harus di-equip di Roll20 supaya muncul saat bertarung"],
         ["Torch", 10], ["Rations", 10], ["Hempen rope (50 ft)", 1], ["Tinderbox", 1],
         ["Bedroll", 1], ["Mess kit", 1], ["Waterskin", 1], ["Backpack", 1], ["Pouch", 1],
         ["Playing card set", 1], ["Insignia of rank", 1], ["Trophy dari musuh yang gugur", 1], ["Common clothes", 1]
@@ -45,7 +47,7 @@ window.INVENTORY = {
     jayn: {
       gp: 60,
       items: [
-        ["Dagger", 2, "Bisa dilempar"], ["Leather armor", 1], ["Thieves' tools", 2, "Tercatat dua kali di sheet"],
+        ["Dagger", 2, "Bisa dilempar. Dibasuh air suci melawan Doru"], ["Bawang putih", "?", "Diambil sebelum sesi 8, sebagian sudah dimakan. Jumlahnya belum dicatat"], ["Leather armor", 1], ["Thieves' tools", 2, "Tercatat dua kali di sheet"],
         ["Disguise kit", 1], ["Deck of marked cards", 1], ["Fine clothes", 1], ["Pouch", 1]
       ]
     },
