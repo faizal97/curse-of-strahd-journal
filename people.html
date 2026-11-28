@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penduduk Barovia · SQNTM DnD Journal</title>
+<meta name="description" content="Semua orang yang sudah kita temui di Barovia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <strong><a href="./">SQNTM DnD Journal</a></strong>
+      <nav aria-label="Sections">
+        <a href="./#next-steps">Next</a>
+        <a href="./#quest">Quest</a>
+        <a href="journal.html">Journal</a>
+        <a href="./#party">Party</a>
+        <a href="./#loot">Loot</a>
+        <a href="people.html" aria-current="page">People</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap page">
+    <header class="page-head">
+      <h1>Penduduk Barovia</h1>
+      <p class="lede" id="people-lede"></p>
+    </header>
+
+    <div class="filters">
+      <div class="seg" role="group" aria-label="Tampilkan">
+        <button type="button" data-f="all" aria-pressed="true">Semua</button>
+        <button type="button" data-f="alive" aria-pressed="false">Masih hidup</button>
+        <button type="button" data-f="dead" aria-pressed="false">Sudah mati</button>
+      </div>
+      <label class="search">
+        <span>Cari nama atau peran</span>
+        <input type="search" id="q" autocomplete="off" placeholder="Misalnya: gereja, Vallaki">
+      </label>
+    </div>
+
+    <div class="people" id="npcs"></div>
+    <p class="empty" id="empty" hidden></p>
+  </main>
+
+  <footer>
+    <div class="wrap"><p>Percayai seperlunya.</p><p class="fresh" id="fresh"></p></div>
+  </footer>
+
+<script src="content.js"></script>
+<script src="common.js?v=2"></script>
+<script>
+  const { $, el, fresh } = window.UI;
+  const c = window.CAMPAIGN;
+  fresh();
+
+  const dead = c.npcs.filter((n) => n.status === "dead").length;
+  $("people-lede").textContent =
+    `${c.npcs.length} orang yang sudah kita temui, ${dead} di antaranya sudah mati. Percayai seperlunya.`;
+
+  const cards = c.npcs.map((n) => {
+    const card = el("article", { class: "person" + (n.status === "dead" ? " dead" : "") + (n.token ? " token" : ""), id: n.id || "" }, [
+      el("figure", {}, [n.img
+        ? el("img", { src: n.img, alt: `Potret ${n.name}`, loading: "lazy" })
+        : el("div", { class: "noimg", "aria-hidden": "true", text: n.name.charAt(0) })]),
+      el("h2", { text: n.name }),
+      el("p", { class: "role", text: n.role }),
+      n.fate ? el("p", { class: "fate", text: n.fate }) : "",
+      el("p", { text: n.text })
+    ]);
+    return { n, card };
+  });
+  $("npcs").replaceChildren(...cards.map((x) => x.card));
+
+  let filter = "all";
+  const norm = (t) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const apply = () => {
+    const q = norm($("q").value.trim());
+    let shown = 0;
+    for (const { n, card } of cards) {
+      const isDead = n.status === "dead";
+      const okF = filter === "all" || (filter === "dead") === isDead;
+      const okQ = !q || norm(`${n.name} ${n.role} ${n.text} ${n.fate || ""}`).includes(q);
+      card.hidden = !(okF && okQ);
+      if (!card.hidden) shown++;
+    }
+    $("empty").hidden = shown > 0;
+    $("empty").textContent = "Tidak ada orang yang cocok. Hapus pencarian atau pilih Semua.";
+  };
+  for (const b of document.querySelectorAll(".seg button")) {
+    b.addEventListener("click", () => {
+      filter = b.dataset.f;
+      for (const o of document.querySelectorAll(".seg button")) o.setAttribute("aria-pressed", String(o === b));
+      apply();
+    });
+  }
+  $("q").addEventListener("input", apply);
+</script>
+</body>
+</html>

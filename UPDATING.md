@@ -1,6 +1,10 @@
 # Updating the journal after a session
 
-The site is three data files plus two pages. Every update touches the data files only.
+The site is three data files plus four pages. Every update touches the data files only.
+
+Pages: `index.html` (where we are now: cliffhanger, next steps, quest, latest session teaser, party, loot), `journal.html` (every session, one at a time, with a list and search; link to one with `journal.html#sesi-8`), `people.html` (all NPCs, with alive/dead filter and search) and `character.html?id=...`.
+
+After changing `style.css` or `common.js`, bump the `?v=` number on their `<link>`/`<script>` tags in every page, or phones keep the old cached copy.
 
 | File | What it holds |
 |---|---|
@@ -40,7 +44,7 @@ node check.mjs
 
 This must say `All parts reviewed through session N`. If it lists anything, that part is outdated. Fix it, then run the check again.
 
-Next, open `index.html` and one `character.html?id=...` page locally (for example with `python3 -m http.server`) and look at them on a phone-sized window.
+Next, open `index.html`, `journal.html`, `people.html` and one `character.html?id=...` page locally (for example with `python3 -m http.server`) and look at them on a phone-sized window.
 
 Last, commit and push. GitHub Pages republishes in about a minute.
 

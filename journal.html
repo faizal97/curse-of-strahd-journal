@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jurnal · SQNTM DnD Journal</title>
+<meta name="description" content="Setiap sesi kampanye Curse of Strahd kita, dari awal sampai sekarang.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <strong><a href="./">SQNTM DnD Journal</a></strong>
+      <nav aria-label="Sections">
+        <a href="./#next-steps">Next</a>
+        <a href="./#quest">Quest</a>
+        <a href="journal.html" aria-current="page">Journal</a>
+        <a href="./#party">Party</a>
+        <a href="./#loot">Loot</a>
+        <a href="people.html">People</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap page">
+    <header class="page-head">
+      <h1>Jurnal</h1>
+      <p class="lede" id="journal-lede"></p>
+    </header>
+
+    <div class="reader-layout">
+      <details class="toc" id="toc">
+        <summary id="toc-summary"></summary>
+        <label class="search">
+          <span>Cari di semua sesi</span>
+          <input type="search" id="q" autocomplete="off" placeholder="Nama, tempat, kejadian">
+        </label>
+        <ol class="toc-list" id="toc-list" reversed></ol>
+        <p class="empty" id="toc-empty" hidden></p>
+      </details>
+
+      <article class="reading" id="reading" aria-live="polite"></article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap"><p>Aku akan terus mengawasi.</p><p class="fresh" id="fresh"></p></div>
+  </footer>
+
+<script src="content.js"></script>
+<script src="common.js?v=2"></script>
+<script>
+  const { $, el, paragraphs, source, body, fresh } = window.UI;
+  const c = window.CAMPAIGN;
+  fresh();
+
+  const sessions = [...c.sessions].sort((a, b) => b.n - a.n);
+  const latest = sessions[0];
+  const first = sessions[sessions.length - 1];
+  const words = (s) => body(s).trim().split(/\s+/).length;
+  const minutes = (s) => Math.max(1, Math.round(words(s) / 200));
+
+  $("journal-lede").textContent =
+    `${sessions.length} sesi sejak ${first.date || "awal kampanye"}. Pilih sebuah sesi dari daftar, atau cari nama dan kejadian di semua sesi sekaligus.`;
+  $("toc-summary").textContent = `Semua sesi (${sessions.length})`;
+
+  // The list is open beside the text on wide screens, folded above it on phones.
+  const wide = matchMedia("(min-width: 56rem)");
+  const syncToc = () => { $("toc").open = wide.matches; };
+  syncToc(); wide.addEventListener("change", syncToc);
+
+  const links = new Map();
+  $("toc-list").replaceChildren(...sessions.map((s) => {
+    const a = el("a", { href: `#sesi-${s.n}` }, [
+      el("span", { class: "n", text: String(s.n) }),
+      el("span", { class: "t", text: s.title }),
+      el("span", { class: "d", text: s.date || "Tanggal belum dicatat" })
+    ]);
+    const li = el("li", { value: String(s.n), class: s.quiet ? "quiet" : "" }, a);
+    links.set(s.n, { li, a });
+    return li;
+  }));
+
+  const nav = (s, label) => s
+    ? el("a", { href: `#sesi-${s.n}` }, [el("span", { class: "dir", text: label }), el("span", { class: "t", text: `Sesi ${s.n}: ${s.title}` })])
+    : el("span");
+
+  const show = (n, { scroll } = {}) => {
+    const s = c.sessions.find((x) => x.n === n) || latest;
+    const i = sessions.indexOf(s);
+    const older = sessions[i + 1], newer = sessions[i - 1];
+
+    const meta = [`Sesi ${s.n}`, s.date || "Tanggal belum dicatat", `${minutes(s)} menit membaca`];
+    $("reading").replaceChildren(
+      el("p", { class: "meta" }, meta.map((m) => el("span", { text: m }))),
+      el("h2", { text: s.title }),
+      el("p", { class: "src", text: source(s) }),
+      el("div", { class: "text", lang: s.lang }, paragraphs(body(s))),
+      s.original ? el("details", { class: "original" }, [
+        el("summary", { text: "Baca versi asli (English)" }),
+        el("div", { class: "text", lang: "en" }, paragraphs(s.original))
+      ]) : "",
+      el("nav", { class: "pager", "aria-label": "Sesi lain" }, [nav(older, "Sebelumnya"), nav(newer, "Berikutnya")])
+    );
+    document.title = `Sesi ${s.n}: ${s.title} · SQNTM DnD Journal`;
+    for (const [k, { a }] of links) k === s.n ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
+    if (!wide.matches) $("toc").open = false;
+    if (scroll) $("reading").scrollIntoView({ block: "start" });
+  };
+
+  const fromHash = () => Number((location.hash.match(/^#sesi-(\d+)$/) || [])[1]) || latest.n;
+  show(fromHash());
+  addEventListener("hashchange", () => show(fromHash(), { scroll: true }));
+
+  // Search filters the list by title and full text, so a name mentioned once in session 3 still turns up.
+  const norm = (t) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  $("q").addEventListener("input", (e) => {
+    const q = norm(e.target.value.trim());
+    let shown = 0;
+    for (const s of sessions) {
+      const hit = !q || norm(`${s.title} ${s.text} ${s.original || ""}`).includes(q);
+      links.get(s.n).li.hidden = !hit;
+      if (hit) shown++;
+    }
+    $("toc-empty").hidden = shown > 0;
+    $("toc-empty").textContent = `Tidak ada sesi yang menyebut "${e.target.value.trim()}". Coba ejaan lain atau nama yang lebih pendek.`;
+  });
+</script>
+</body>
+</html>

@@ -8,19 +8,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <header class="bar">
     <div class="wrap">
-      <strong>SQNTM DnD Journal</strong>
+      <strong><a href="./">SQNTM DnD Journal</a></strong>
       <nav aria-label="Sections">
         <a href="#next-steps">Next</a>
         <a href="#quest">Quest</a>
-        <a href="#journal">Journal</a>
+        <a href="journal.html">Journal</a>
         <a href="#party">Party</a>
         <a href="#loot">Loot</a>
-        <a href="#people">People</a>
+        <a href="people.html">People</a>
       </nav>
     </div>
   </header>
@@ -68,9 +68,8 @@
 
     <section id="journal">
       <div class="wrap">
-        <h2>Jurnal</h2>
-        <p class="lede">Setiap sesi menurut penulis yang tak terlihat, dari yang terbaru. Ketuk sebuah sesi untuk membacanya.</p>
-        <div class="journal" id="sessions"></div>
+        <h2>Sesi terakhir</h2>
+        <div class="latest-teaser" id="latest"></div>
       </div>
     </section>
 
@@ -102,8 +101,9 @@
     <section id="people">
       <div class="wrap">
         <h2>Penduduk Barovia</h2>
-        <p class="lede">Semua yang sudah kita temui. Percayai seperlunya.</p>
-        <div class="people" id="npcs"></div>
+        <p class="lede" id="people-count"></p>
+        <ul class="faces" id="faces"></ul>
+        <p><a class="more" href="people.html">Lihat semua penduduk</a></p>
       </div>
     </section>
   </main>
@@ -115,18 +115,15 @@
 
 <script src="content.js"></script>
 <script src="inventory.js"></script>
+<script src="common.js?v=2"></script>
 <script>
+  const { $, el, paragraphs, source, body, fresh } = window.UI;
   const c = window.CAMPAIGN;
-  const $ = (id) => document.getElementById(id);
-  const el = (tag, attrs = {}, kids = []) => {
-    const n = document.createElement(tag);
-    for (const [k, v] of Object.entries(attrs)) k === "text" ? (n.textContent = v) : n.setAttribute(k, v);
-    for (const kid of [].concat(kids)) n.append(kid);
-    return n;
-  };
-  const paragraphs = (s) => s.split(/\n\s*\n/).map((p) => el("p", { text: p.trim() }));
+  fresh();
 
-  $("fresh").textContent = `Terakhir diperbarui setelah sesi ${c.lastUpdate.session}, ${c.lastUpdate.date}.`;
+  // Old links to sections that now have their own page.
+  if (location.hash === "#journal") location.replace("journal.html");
+  if (location.hash === "#people") location.replace("people.html");
 
   // Hero
   $("leftoff-context").textContent = c.leftOff.text;
@@ -169,27 +166,19 @@
   $("quest-from").textContent = c.quest.from;
   $("threads").replaceChildren(...c.threads.map((t) => el("li", { text: t })));
 
-  // Journal, newest first, latest open
-  const ordered = [...c.sessions].sort((a, b) => b.n - a.n);
-  $("sessions").replaceChildren(...ordered.map((s, i) => {
-    const d = el("details", { class: "entry" + (i === 0 ? " latest" : "") + (s.quiet ? " quiet" : "") });
-    if (i === 0) d.open = true;
-    d.append(
-      el("summary", {}, [
-        el("span", { class: "num", text: `Sesi ${s.n}` }),
-        el("span", { class: "ttl", text: s.title }),
-        s.date ? el("span", { class: "date", text: s.date }) : ""
-      ]),
-      el("div", { class: "text", lang: s.lang }, paragraphs(s.text))
-    );
-    if (s.original) {
-      d.append(el("details", { class: "original" }, [
-        el("summary", { text: "Baca versi asli (English)" }),
-        el("div", { class: "text", lang: "en" }, paragraphs(s.original))
-      ]));
-    }
-    return d;
-  }));
+  // Latest session: the opening of the text, the rest lives on the journal page.
+  const last = [...c.sessions].sort((a, b) => b.n - a.n)[0];
+  const opening = paragraphs(body(last)).slice(0, 2);
+  $("latest").replaceChildren(
+    el("p", { class: "meta" }, [el("span", { text: `Sesi ${last.n}` }), el("span", { text: last.date || "Tanggal belum dicatat" })]),
+    el("h3", {}, el("a", { href: `journal.html#sesi-${last.n}`, text: last.title })),
+    el("p", { class: "src", text: source(last) }),
+    el("div", { class: "text", lang: last.lang }, opening),
+    el("p", { class: "links" }, [
+      el("a", { class: "more", href: `journal.html#sesi-${last.n}`, text: `Lanjut membaca sesi ${last.n}` }),
+      el("a", { href: "journal.html", text: `Semua ${c.sessions.length} sesi` })
+    ])
+  );
 
   // Party
   $("party-list").replaceChildren(...c.party.map((p) =>
@@ -217,16 +206,13 @@
     el("li", { class: "total" }, [el("span", { text: "Total" }), el("span", { text: `${total} gp` })])
   );
 
-  // NPCs
-  $("npcs").replaceChildren(...c.npcs.map((n) =>
-    el("article", { class: "person" + (n.status === "dead" ? " dead" : "") + (n.token ? " token" : "") }, [
-      el("figure", {}, [n.img
-        ? el("img", { src: n.img, alt: `Potret ${n.name}`, loading: "lazy" })
-        : el("div", { class: "noimg", "aria-hidden": "true", text: n.name.charAt(0) })]),
-      el("h3", { text: n.name }),
-      el("p", { class: "role", text: n.role }),
-      n.fate ? el("p", { class: "fate", text: n.fate }) : "",
-      el("p", { text: n.text })
+  // People: a row of faces, the full list lives on its own page.
+  const dead = c.npcs.filter((n) => n.status === "dead").length;
+  $("people-count").textContent = `${c.npcs.length} orang sudah kita temui, ${dead} di antaranya sudah mati. Percayai seperlunya.`;
+  $("faces").replaceChildren(...c.npcs.filter((n) => n.img).map((n) =>
+    el("li", { class: n.status === "dead" ? "dead" : "" }, [
+      el("img", { src: n.img, alt: "", loading: "lazy" }),
+      el("span", { text: n.name.replace(/^(Father|Mother|Lady|Lord|Sir|Madam)\s+/, "").split(" ")[0] })
     ])));
 </script>
 </body>
