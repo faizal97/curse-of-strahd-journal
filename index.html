@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header class="bar">
@@ -209,10 +209,10 @@
   // People: a row of faces, the full list lives on its own page.
   const dead = c.npcs.filter((n) => n.status === "dead").length;
   $("people-count").textContent = `${c.npcs.length} orang sudah kita temui, ${dead} di antaranya sudah mati. Percayai seperlunya.`;
-  $("faces").replaceChildren(...c.npcs.filter((n) => n.img).map((n) =>
+  $("faces").replaceChildren(...c.npcs.map((n) =>
     el("li", { class: n.status === "dead" ? "dead" : "" }, [
-      el("img", { src: n.img, alt: "", loading: "lazy" }),
-      el("span", { text: n.name.replace(/^(Father|Mother|Lady|Lord|Sir|Madam)\s+/, "").split(" ")[0] })
+      n.img ? el("img", { src: n.img, alt: "", loading: "lazy" }) : el("span", { class: "initial", "aria-hidden": "true", text: n.name.charAt(0) }),
+      el("span", { text: n.name.replace(/^(Father|Mother|Lady|Lord|Sir|Madam)\s+/, "").split(" ")[0].replace(/[,.]$/, "") })
     ])));
 </script>
 </body>

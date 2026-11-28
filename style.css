@@ -197,7 +197,12 @@
   .faces li { display: grid; justify-items: center; gap: .35rem; width: 4.75rem; text-align: center; font-size: .9rem; color: var(--ink-soft); }
   .faces img { width: 4.25rem; height: 4.25rem; object-fit: cover; object-position: top; border-radius: 50%; border: 2px solid var(--rule); background: var(--vellum); }
   .faces .dead img { filter: grayscale(1) brightness(.92); }
-  .faces .dead span { text-decoration: line-through; text-decoration-color: var(--wine); }
+  .faces .initial {
+    width: 4.25rem; height: 4.25rem; border-radius: 50%; border: 2px solid var(--rule); background: var(--vellum);
+    display: grid; place-items: center; font: 400 2rem/1 var(--display); color: var(--ink-soft);
+  }
+  .faces .dead .initial { color: var(--wine); }
+  .faces .dead span:last-child { text-decoration: line-through; text-decoration-color: var(--wine); }
 
   /* People page filters */
   .filters { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: end; margin: 2rem 0 2.5rem; }
