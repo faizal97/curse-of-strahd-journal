@@ -18,7 +18,7 @@ After changing `style.css` or `common.js`, bump the `?v=` number on their `<link
 - The DM's journal entry, if there is one. Otherwise a few bullet points on what happened.
 - Where the session ended (the new cliffhanger).
 - Loot found, gold spent or earned, items used up (holy water, rations, bolts, scrolls).
-- New NPCs, with a portrait if the DM shared one.
+- New NPCs, with a portrait if the DM shared one. A picture we found ourselves gets `placeholder: true` (and `credit` if the license needs it); when the DM shares the real one, replace the file and remove both.
 - Questions that got answered, and new ones that came up.
 - Level-ups, new spells, or anything that changed on a character sheet. Fresh Roll20 PDF exports are best.
 - The next session's date and time.
