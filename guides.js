@@ -3,7 +3,7 @@
 window.GUIDES = {
   duff: {
     asOf: 9,
-    stats: "AC 18 · HP 33 · Init -1 · Speed 30 · DC mantra 13",
+    stats: "AC 18 · HP 32 · Init -1 · Speed 30 · DC mantra 13",
     turn: [
       "Ronde pertama: Bless (action) kalau teman-teman sedang menyerang. Kalau tidak, serang lalu pakai Compelled Duel atau Shield of Faith (bonus action).",
       "Ronde berikutnya: serang dengan longsword. Kalau kena mayat hidup, pakai Divine Smite (3d8 radiant).",
@@ -11,7 +11,7 @@ window.GUIDES = {
       "Slot mantra habis: Harness Divine Power (bonus action) untuk mengembalikan satu slot."
     ],
     abilities: [
-      ["Longsword + perisai", "+5 untuk kena, 1d8+5 slashing. Dueling sudah menambah +2; cek apakah macro Roll20 masih menulis +3."],
+      ["Longsword + perisai", "+6 untuk kena, 1d8+6 slashing (Strength +4, Dueling +2). Roll20 menulis 1d8+4: tambahkan +2 dari Dueling sendiri, atau perbaiki di sheet."],
       ["Divine Smite", "Setelah serangan jarak dekat kena, habiskan satu slot: +2d8 radiant, +3d8 melawan mayat hidup atau iblis. Kalau kritis, dadunya digandakan. Bukan mantra, jadi boleh dipakai bersama mantra bonus action seperti Shield of Faith. Di Roll20: nyalakan Divine Smite di bagian Effects, lalu klik ulang damage."],
       ["Divine Sense", "Action, 4 kali. Tahu lokasi mayat hidup, iblis, atau celestial dalam 60 ft yang tidak tertutup penuh."],
       ["Sentinel", "Musuh di sebelahmu menyerang orang lain? Pakai reaction untuk menyerangnya. Opportunity attack yang kena membuat kecepatannya jadi 0."],
@@ -27,7 +27,7 @@ window.GUIDES = {
       "Insight +3 untuk membaca apakah seseorang berbohong."
     ],
     tonight: [
-      "Kamu sekarang level 4: HP maksimal 33, Lay on Hands 20 HP. Feat atau ability score belum dipilih; rencananya dibahas bersama sebelum sesi.",
+      "Kamu sekarang level 4: HP maksimal 32, Strength 18 (naik +2), Lay on Hands 20 HP. Longsword-mu sekarang +6 untuk kena.",
       "Leher bekas gigitan Doru sudah disiram air suci oleh Bildrath.",
       "Kamu juru bicara di kemah Vistani (Persuasion +5). Bilang kita dikirim keluarga Indirovich, bukan Bildrath, dan perkenalkan Ireena.",
       "Ireena masih menganggap kita setan. Jangan memaksa; biarkan perjalanan yang bicara.",
@@ -42,16 +42,17 @@ window.GUIDES = {
 
   bromli: {
     asOf: 9,
-    stats: "AC 12 · HP belum dicatat (level 4) · Init +0 · Speed 25 · Str +3",
+    stats: "AC 12 · HP 33 · Init +0 · Speed 25 · Str +4",
     turn: [
       "Bonus action: Rage. Kerusakan +2, tahan separuh kerusakan senjata, keuntungan pada cek dan save Strength.",
       "Saat Rage, pilih bentuk Beast: Bite, Claws, atau Tail (lihat di bawah). Kalau tidak, pakai greataxe.",
       "Reckless Attack kalau musuh sudah lemah. Kamu dapat advantage, tapi musuh juga dapat advantage menyerangmu.",
-      "Lempar handaxe atau javelin ke musuh yang jauh (+5, 1d6+3).",
+      "Lempar handaxe atau javelin ke musuh yang jauh (+6, 1d6+4).",
       "Berdiri mengapit musuh bersama teman: +2 untuk kena (house rule). Itu juga membuka Sneak Attack untuk Jayn."
     ],
     abilities: [
-      ["Greataxe", "+5 untuk kena, 1d12+3 slashing, +2 saat Rage."],
+      ["Greataxe", "+6 untuk kena, 1d12+4 slashing, +2 saat Rage."],
+      ["Slasher (feat baru di level 4)", "Sekali per giliran, saat serangan slashing kena (greataxe, handaxe), kecepatan musuh turun 10 ft sampai giliranmu berikutnya. Kalau kritis, musuh disadvantage pada semua serangannya sampai giliranmu berikutnya. Cocok untuk menahan serigala yang mengejar Ireena."],
       ["Rage (3 kali per istirahat panjang)", "Bonus action, 1 menit. Berhenti kalau satu giliran kamu tidak menyerang dan tidak terkena serangan."],
       ["Form of the Beast: Bite", "1d8. Kalau HP kamu di bawah setengah, sekali per giliran kamu sembuh 2 HP saat gigitan kena. Cocok untuk bertahan."],
       ["Form of the Beast: Claws", "1d6 per cakar, dan dapat satu serangan cakar tambahan. Cocok untuk banyak musuh kecil."],
@@ -61,11 +62,11 @@ window.GUIDES = {
     ],
     outside: [
       "Perception dan Insight +2. Kamu bisa melihat dalam gelap, jadi kamu penjaga malam yang bagus.",
-      "Athletics +3 untuk mendobrak pintu, mengangkat, atau bergulat.",
+      "Athletics +4 untuk mendobrak pintu, mengangkat, atau bergulat.",
       "Julukanmu 'Never Knock'. DM jelas sedang menunggu kamu di depan pintu itu."
     ],
     tonight: [
-      "Kamu sekarang level 4. HP maksimal belum dicatat. Feat atau ability score belum dipilih.",
+      "Kamu sekarang level 4: HP maksimal 33, Strength 18, dan feat Slasher. Pakai Slasher pada musuh yang lari atau mengejar Ireena.",
       "Kamu paham sihir pedagang pengembara: biasanya abjuration (pelindung, penangkal, kutukan). Perhatikan itu di kemah Vistani.",
       "Kamu yang membaca perasaan gagak (sedih dan kecewa). Tetap beri ia makan.",
       "Di perjalanan ke kemah dan ke Vallaki kamu di barisan depan. Darkvision-mu penting kalau kita bermalam di jalan."
@@ -80,7 +81,7 @@ window.GUIDES = {
 
   "dan-garr": {
     asOf: 9,
-    stats: "AC 13 · HP belum dicatat (level 4) · Init +3 · Speed 40 · Ki 4",
+    stats: "AC 13 · HP 27 · Init +3 · Speed 40 · Ki 4",
     turn: [
       "Action: Attack dengan pukulan (+5, 1d4+3). Lalu bonus action untuk satu pukulan lagi, gratis.",
       "Atau bayar 1 ki untuk Flurry of Blows: dua pukulan sebagai bonus action.",
@@ -91,13 +92,13 @@ window.GUIDES = {
     abilities: [
       ["Pukulan (Martial Arts)", "+5 untuk kena, 1d4+3 bludgeoning. Pukulan tambahan sebagai bonus action setiap kali kamu Attack."],
       ["Ki (4 poin per istirahat pendek)", "Flurry of Blows, Patient Defense, atau Step of the Wind. Kembali penuh setelah istirahat pendek."],
-      ["Open Hand Technique", "Saat Flurry kena: musuh jatuh (save Dex), terdorong 15 ft (save Str), atau tidak bisa reaction. DC-nya rendah (9) karena Wisdom -1, jadi jangan terlalu mengandalkan efek jatuh."],
+      ["Open Hand Technique", "Saat Flurry kena: musuh jatuh (save Dex), terdorong 15 ft (save Str), atau tidak bisa reaction. DC-nya 10. Masih rendah, jadi jangan terlalu mengandalkan efek jatuh."],
       ["Deflect Missiles", "Reaction saat kena senjata jarak jauh: kurangi kerusakan 1d10+6. Kalau jadi 0, tangkap dan lempar balik (1 ki). Pas untuk pemanah tanpa daging itu."],
       ["Kecepatan 40 ft", "Paling cepat di party. Kamu yang mengejar, mengintai, atau lari minta tolong."],
       ["Half-Elf", "Darkvision. Advantage melawan charm, dan tidak bisa ditidurkan dengan sihir."],
       ["Light crossbow", "+5, 1d8+3 untuk jarak jauh."],
       ["Slow Fall (baru di level 4)", "Reaction saat jatuh: kurangi kerusakan jatuh sebanyak 5 × level monk (20)."],
-      ["Pedang perak Doru", "Short sword perak berukiran \"Donavich, my father\". Monk bisa memakai short sword sebagai senjata monk. Perak berguna melawan serigala dan yang lebih besar."]
+      ["Pedang perak Doru", "Short sword perak berukiran \"Donavich, my father\". Monk bisa memakai short sword sebagai senjata monk. Sudah ada di inventory Roll20-mu, tapi belum muncul di daftar serangan: equip dulu sebelum sesi. Perak berguna melawan serigala dan yang lebih besar."]
     ],
     outside: [
       "Intimidation +5. Kamu cocok untuk menekan orang seperti Bildrath.",
@@ -105,14 +106,14 @@ window.GUIDES = {
       "Kamu yang mendengar sesuatu menabrak jendela di sesi 4. Ceritakan ke yang lain."
     ],
     tonight: [
-      "Kamu sekarang level 4: ki 4 dan Slow Fall. HP maksimal belum dicatat. Feat atau ability score belum dipilih.",
+      "Kamu sekarang level 4: HP maksimal 27, ki 4, Slow Fall, dan Wisdom naik jadi 11 (DC Open Hand 10, Perception lebih baik).",
       "Kamu memegang pedang perak Doru. Hati-hati menunjukkannya di depan Ireena.",
       "Tutup telingamu dengan tudung sebelum masuk Vallaki. Di sana \"pointy ears\" adalah hinaan.",
       "Beli bolt kalau ada pedagang di kemah Vistani. Light crossbow-mu masih belum punya bolt.",
       "Di jalan kamu yang mengintai di depan, bersama gagak. Jangan berjaga malam sendirian."
     ],
     careful: [
-      "Passive Perception cuma 9. Jangan jaga malam sendirian.",
+      "Passive Perception cuma 10. Jangan jaga malam sendirian.",
       "AC 13 dan HP 21. Jangan jadi garis depan terlalu lama.",
       "Ki cuma 4. Simpan satu untuk kabur atau Deflect Missiles.",
       "Light crossbow-mu tidak punya bolt di inventory. Beli di toko Bildrath, atau pakai dart dulu.",

@@ -1,19 +1,19 @@
 # Duff Tareezy — Cheat Sheet
-Human (Variant) Paladin 3, Oath of the Ancients · Soldier (Officer) · Order: Evergreen Dawn
+Human (Variant) Paladin 4, Oath of the Ancients · Soldier (Officer) · Order: Evergreen Dawn
 Recaps spell him "Duft".
 
 ## Numbers at a glance
 | AC | HP | Init | Speed | Spell DC | Spell atk | Passive Perc |
 |---|---|---|---|---|---|---|
-| 18 (chain + shield) | 25 | **-1** (you'll often go late) | 30 | 13 | +5 | 13 |
+| 18 (chain + shield) | 32 | **-1** (you'll often go late) | 30 | 13 | +5 | 13 |
 
-**Good skills:** Athletics +5 · Persuasion +5 · Intimidation +5 · Insight +3 · Perception +3
+**Good skills:** Athletics +6 · Persuasion +5 · Intimidation +5 · Insight +3 · Perception +3
 **Bad:** Dex -1 (Stealth at disadvantage in chain mail), Int -2 (let others investigate/read), Con save only +1 (concentration breaks easily)
 
 ## Attacks
 | Attack | Hit | Damage | Note |
 |---|---|---|---|
-| **Longsword + shield** | +5 | **1d8+5** slashing | Sheet says +3. **Dueling adds +2** when one-handed with shield. Check Roll20 macro. |
+| **Longsword + shield** | +6 | **1d8+6** slashing | Str 18 (+4) + **Dueling +2**. Roll20 shows 1d8+4, so add the +2 yourself. |
 | Longsword two-handed | +5 | 1d10+3 | Worse: lose shield (AC 16) and Dueling. Don't. |
 | Javelin (x5) | +5 | 1d6+3 | Thrown 30/120 ft. Use vs archers / fliers. |
 | **Divine Smite** (after a hit) | — | **+2d8 radiant**, **+3d8 vs undead/fiend** | Costs 1 slot. Decide after you hit. On a crit, smite dice double. |

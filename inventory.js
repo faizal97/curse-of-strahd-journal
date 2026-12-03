@@ -31,7 +31,7 @@ window.INVENTORY = {
       ]
     },
     bromli: {
-      gp: 130,
+      gp: 140,
       items: [
         ["Greataxe", 1], ["Handaxe", 2, "Bisa dilempar"], ["Javelin", 4, "Bisa dilempar"],
         ["Torch", 10], ["Rations", 10], ["Waterskin", 3], ["Hempen rope (50 ft)", 1],
@@ -39,8 +39,9 @@ window.INVENTORY = {
       ]
     },
     "dan-garr": {
-      gp: 100,
+      gp: 90,
       items: [
+        ["Short sword perak milik Doru", 1, "Berukiran \"Donavich, my father\". Belum muncul di daftar serangan Roll20"],
         ["Light crossbow", 1, "Tidak ada bolt di inventory"], ["Dart", 11, "Senjata lempar"], ["Mace", 1, "Harus di-equip di Roll20 supaya muncul saat bertarung"],
         ["Torch", 10], ["Rations", 10], ["Hempen rope (50 ft)", 1], ["Tinderbox", 1],
         ["Bedroll", 1], ["Mess kit", 1], ["Waterskin", 1], ["Backpack", 1], ["Pouch", 1],

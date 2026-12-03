@@ -163,5 +163,5 @@ Ireena tapped Bromli; long rest; mirror figure; Divine Sense found Seriach (hell
 - Ireena's house: she slapped Ismark; Jayn's Deception (9) failed; Ireena overheard everything, calls us devils. Persuasion 18 convinced Ismark, not Ireena. Ireena nat 20 on Jayn for 16; Parriwimple took it on his hand. Insight 17: she's angry at herself. We did not tell Ismark Donavich is dead. Jayn healed Parriwimple with a healing kit. Raven is sad.
 - Ireena (23) left with us at dusk with an explorer's pack, fine clothes and two short swords. Parriwimple stays.
 - DM epilogue (characters don't know): Ismark found Donavich, Feather Fall onto the altar. Bildrath took the blame, shop looted for villagers, stoned, survived. He loved Donavich's wife. Village has no cleric. Parriwimple alone in the fields with a Morninglord symbol and the rose. Barovia arc complete.
-- Level 4 for all. Duff 33 HP. Others' HP not recorded. Feat/ASI choices to be discussed before next session.
+- Level 4 for all. Sheets (4 Dec): Duff 32 HP, ASI +2 Str (18). Bromli 33 HP, Slasher feat (Str 18). Dan Garr 27 HP, ASI (Wis 9 -> 11). Jayn and Cha Garr not yet.
 - Next session: Thu 10 Dec 2026, 21:00.
