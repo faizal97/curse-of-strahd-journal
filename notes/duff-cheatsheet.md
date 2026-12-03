@@ -13,7 +13,7 @@ Recaps spell him "Duft".
 ## Attacks
 | Attack | Hit | Damage | Note |
 |---|---|---|---|
-| **Longsword + shield** | +6 | **1d8+6** slashing | Str 18 (+4) + **Dueling +2**. Roll20 shows 1d8+4, so add the +2 yourself. |
+| **Longsword + shield** | +6 | **1d8+6** slashing | Str 18 (+4) + **Dueling +2**. Dueling effect is on in Roll20, so the +2 is added automatically. |
 | Longsword two-handed | +5 | 1d10+3 | Worse: lose shield (AC 16) and Dueling. Don't. |
 | Javelin (x5) | +5 | 1d6+3 | Thrown 30/120 ft. Use vs archers / fliers. |
 | **Divine Smite** (after a hit) | — | **+2d8 radiant**, **+3d8 vs undead/fiend** | Costs 1 slot. Decide after you hit. On a crit, smite dice double. |

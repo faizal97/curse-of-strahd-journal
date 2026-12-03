@@ -11,7 +11,7 @@ window.GUIDES = {
       "Slot mantra habis: Harness Divine Power (bonus action) untuk mengembalikan satu slot."
     ],
     abilities: [
-      ["Longsword + perisai", "+6 untuk kena, 1d8+6 slashing (Strength +4, Dueling +2). Roll20 menulis 1d8+4: tambahkan +2 dari Dueling sendiri, atau perbaiki di sheet."],
+      ["Longsword + perisai", "+6 untuk kena, 1d8+6 slashing (Strength +4, Dueling +2). Di Roll20, effect Dueling sudah menyala dan menambah +2 otomatis. Biarkan menyala."],
       ["Divine Smite", "Setelah serangan jarak dekat kena, habiskan satu slot: +2d8 radiant, +3d8 melawan mayat hidup atau iblis. Kalau kritis, dadunya digandakan. Bukan mantra, jadi boleh dipakai bersama mantra bonus action seperti Shield of Faith. Di Roll20: nyalakan Divine Smite di bagian Effects, lalu klik ulang damage."],
       ["Divine Sense", "Action, 4 kali. Tahu lokasi mayat hidup, iblis, atau celestial dalam 60 ft yang tidak tertutup penuh."],
       ["Sentinel", "Musuh di sebelahmu menyerang orang lain? Pakai reaction untuk menyerangnya. Opportunity attack yang kena membuat kecepatannya jadi 0."],
