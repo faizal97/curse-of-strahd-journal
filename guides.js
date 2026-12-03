@@ -2,12 +2,12 @@
 // Keyed by the party member's id in content.js. Rules follow the sheets: 5e 2014 plus Tasha's options.
 window.GUIDES = {
   duff: {
-    asOf: 8,
-    stats: "AC 18 · HP 25 · Init -1 · Speed 30 · DC mantra 13",
+    asOf: 9,
+    stats: "AC 18 · HP 33 · Init -1 · Speed 30 · DC mantra 13",
     turn: [
       "Ronde pertama: Bless (action) kalau teman-teman sedang menyerang. Kalau tidak, serang lalu pakai Compelled Duel atau Shield of Faith (bonus action).",
       "Ronde berikutnya: serang dengan longsword. Kalau kena mayat hidup, pakai Divine Smite (3d8 radiant).",
-      "Ada teman tumbang: Lay on Hands (action), cukup 5–10 HP untuk membangunkannya.",
+      "Ada teman tumbang: Lay on Hands (action), cukup 5–10 HP dari 20 untuk membangunkannya.",
       "Slot mantra habis: Harness Divine Power (bonus action) untuk mengembalikan satu slot."
     ],
     abilities: [
@@ -16,8 +16,10 @@ window.GUIDES = {
       ["Divine Sense", "Action, 4 kali. Tahu lokasi mayat hidup, iblis, atau celestial dalam 60 ft yang tidak tertutup penuh."],
       ["Sentinel", "Musuh di sebelahmu menyerang orang lain? Pakai reaction untuk menyerangnya. Opportunity attack yang kena membuat kecepatannya jadi 0."],
       ["Channel Divinity (1 kali per istirahat pendek)", "Nature's Wrath: jerat satu musuh dalam 10 ft. Turn the Faithless: usir fey dan iblis, tapi tidak mempan pada mayat hidup, dan membuka wujud asli makhluk yang menyamar."],
-      ["Lay on Hands", "15 HP per istirahat panjang. Bisa juga menyembuhkan racun atau penyakit. Tidak berguna pada mayat hidup."],
-      ["Mantra (3 slot level 1)", "Bless, Shield of Faith, Compelled Duel, Heroism, Ensnaring Strike, Speak with Animals. Semua concentration kecuali Speak with Animals, jadi hanya satu yang bisa aktif."]
+      ["Lay on Hands", "20 HP per istirahat panjang. Bisa juga menyembuhkan racun atau penyakit. Tidak berguna pada mayat hidup."],
+      ["Mantra (3 slot level 1)", "Bless, Shield of Faith, Compelled Duel, Heroism, Ensnaring Strike, Speak with Animals. Semua concentration kecuali Speak with Animals, jadi hanya satu yang bisa aktif."],
+      ["Membuat air suci", "Ritual 1 sampai 3 jam (Religion), 25 gp dan satu slot level 1 per botol, dengan air bersih. Desa Barovia sekarang tidak punya yang bisa membuatnya."],
+      ["Dewamu", "Dewa baru tanpa nama di bawah panteon Selûne, dewi bulan dari Feywild. Membenci keserakahan, rasisme, dan yang demonik. Mayat hidup, iblis, dan makhluk astral gelap harus dibasmi, apa pun situasinya. Cara beribadah: duduk di tepi danau dan menatap pantulan bulan."]
     ],
     outside: [
       "Speak with Animals untuk bicara dengan gagak berbulu biru.",
@@ -25,11 +27,11 @@ window.GUIDES = {
       "Insight +3 untuk membaca apakah seseorang berbohong."
     ],
     tonight: [
-      "HP-mu 11 dari 25, dan belum ada istirahat panjang. Lay on Hands masih 15 HP kalau belum kamu pakai: 5 sampai 10 untuk dirimu sebelum bertarung lagi.",
-      "Dua slot mantra terpakai melawan Doru (Divine Smite dan Shield of Faith). Kalau tinggal satu, Harness Divine Power bisa mengembalikan satu slot, tapi memakai Channel Divinity.",
-      "Kamu juru bicara terbaik (Persuasion +5). Pakai untuk Ireena dan Ismark soal Doru dan Donavich, tapi dengarkan dulu.",
-      "Ambil imbalan Bildrath bersama Jayn. Ia sekarang di pihak kita, jadi tanya juga soal pedagang perempuan yang membawa Doru ke utara.",
-      "Kamu masih selalu merasa diawasi. Beri tahu DM kalau perasaan itu tiba-tiba menguat."
+      "Kamu sekarang level 4: HP maksimal 33, Lay on Hands 20 HP. Feat atau ability score belum dipilih; rencananya dibahas bersama sebelum sesi.",
+      "Leher bekas gigitan Doru sudah disiram air suci oleh Bildrath.",
+      "Kamu juru bicara di kemah Vistani (Persuasion +5). Bilang kita dikirim keluarga Indirovich, bukan Bildrath, dan perkenalkan Ireena.",
+      "Ireena masih menganggap kita setan. Jangan memaksa; biarkan perjalanan yang bicara.",
+      "Di Vallaki ada gereja. Kalau ada kesempatan, cari danau dan beribadah pada dewamu dengan menatap pantulan bulan."
     ],
     careful: [
       "Concentration Save cuma +1. Bless mudah buyar saat kamu terkena serangan.",
@@ -39,8 +41,8 @@ window.GUIDES = {
   },
 
   bromli: {
-    asOf: 8,
-    stats: "AC 12 · HP 26 · Init +0 · Speed 25 · Str +3",
+    asOf: 9,
+    stats: "AC 12 · HP belum dicatat (level 4) · Init +0 · Speed 25 · Str +3",
     turn: [
       "Bonus action: Rage. Kerusakan +2, tahan separuh kerusakan senjata, keuntungan pada cek dan save Strength.",
       "Saat Rage, pilih bentuk Beast: Bite, Claws, atau Tail (lihat di bawah). Kalau tidak, pakai greataxe.",
@@ -63,10 +65,10 @@ window.GUIDES = {
       "Julukanmu 'Never Knock'. DM jelas sedang menunggu kamu di depan pintu itu."
     ],
     tonight: [
-      "Belum ada istirahat panjang sejak pagi. Cek sisa Rage di sheet.",
-      "Air suci di waterskin-mu belum terpakai. Menyiramkannya ke musuh memakai action (improvised attack), bukan bonus action.",
-      "Kamu yang menemani Ireena sampai pagi di malam panjang. Mungkin ia lebih mau bicara denganmu daripada dengan yang lain.",
-      "Di perjalanan ke Vallaki kamu di barisan depan. Darkvision-mu penting saat bermalam di jalan."
+      "Kamu sekarang level 4. HP maksimal belum dicatat. Feat atau ability score belum dipilih.",
+      "Kamu paham sihir pedagang pengembara: biasanya abjuration (pelindung, penangkal, kutukan). Perhatikan itu di kemah Vistani.",
+      "Kamu yang membaca perasaan gagak (sedih dan kecewa). Tetap beri ia makan.",
+      "Di perjalanan ke kemah dan ke Vallaki kamu di barisan depan. Darkvision-mu penting kalau kita bermalam di jalan."
     ],
     careful: [
       "AC cuma 12. Reckless Attack membuatmu sangat mudah dipukul.",
@@ -77,8 +79,8 @@ window.GUIDES = {
   },
 
   "dan-garr": {
-    asOf: 8,
-    stats: "AC 13 · HP 21 · Init +3 · Speed 40 · Ki 3",
+    asOf: 9,
+    stats: "AC 13 · HP belum dicatat (level 4) · Init +3 · Speed 40 · Ki 4",
     turn: [
       "Action: Attack dengan pukulan (+5, 1d4+3). Lalu bonus action untuk satu pukulan lagi, gratis.",
       "Atau bayar 1 ki untuk Flurry of Blows: dua pukulan sebagai bonus action.",
@@ -88,12 +90,14 @@ window.GUIDES = {
     ],
     abilities: [
       ["Pukulan (Martial Arts)", "+5 untuk kena, 1d4+3 bludgeoning. Pukulan tambahan sebagai bonus action setiap kali kamu Attack."],
-      ["Ki (3 poin per istirahat pendek)", "Flurry of Blows, Patient Defense, atau Step of the Wind. Kembali penuh setelah istirahat pendek."],
+      ["Ki (4 poin per istirahat pendek)", "Flurry of Blows, Patient Defense, atau Step of the Wind. Kembali penuh setelah istirahat pendek."],
       ["Open Hand Technique", "Saat Flurry kena: musuh jatuh (save Dex), terdorong 15 ft (save Str), atau tidak bisa reaction. DC-nya rendah (9) karena Wisdom -1, jadi jangan terlalu mengandalkan efek jatuh."],
       ["Deflect Missiles", "Reaction saat kena senjata jarak jauh: kurangi kerusakan 1d10+6. Kalau jadi 0, tangkap dan lempar balik (1 ki). Pas untuk pemanah tanpa daging itu."],
       ["Kecepatan 40 ft", "Paling cepat di party. Kamu yang mengejar, mengintai, atau lari minta tolong."],
       ["Half-Elf", "Darkvision. Advantage melawan charm, dan tidak bisa ditidurkan dengan sihir."],
-      ["Light crossbow", "+5, 1d8+3 untuk jarak jauh."]
+      ["Light crossbow", "+5, 1d8+3 untuk jarak jauh."],
+      ["Slow Fall (baru di level 4)", "Reaction saat jatuh: kurangi kerusakan jatuh sebanyak 5 × level monk (20)."],
+      ["Pedang perak Doru", "Short sword perak berukiran \"Donavich, my father\". Monk bisa memakai short sword sebagai senjata monk. Perak berguna melawan serigala dan yang lebih besar."]
     ],
     outside: [
       "Intimidation +5. Kamu cocok untuk menekan orang seperti Bildrath.",
@@ -101,23 +105,24 @@ window.GUIDES = {
       "Kamu yang mendengar sesuatu menabrak jendela di sesi 4. Ceritakan ke yang lain."
     ],
     tonight: [
-      "Father Donavich bertanya padamu soal menanggung dosa orang tua dan anak, dan jawabanmu yang paling ia dengar. Ingat percakapan itu.",
-      "Kamu yang tahu tentang Seriach, Sykane, dan Zantras. Ceritakan mana yang menginginkan jiwa, mana yang menginginkan kepala, dan siapa sang kingmaker.",
-      "Beli bolt di toko Bildrath sebelum berangkat. Light crossbow-mu belum punya bolt.",
-      "Di jalan ke Vallaki kamu yang mengintai di depan, bersama gagak. Jangan berjaga malam sendirian."
+      "Kamu sekarang level 4: ki 4 dan Slow Fall. HP maksimal belum dicatat. Feat atau ability score belum dipilih.",
+      "Kamu memegang pedang perak Doru. Hati-hati menunjukkannya di depan Ireena.",
+      "Tutup telingamu dengan tudung sebelum masuk Vallaki. Di sana \"pointy ears\" adalah hinaan.",
+      "Beli bolt kalau ada pedagang di kemah Vistani. Light crossbow-mu masih belum punya bolt.",
+      "Di jalan kamu yang mengintai di depan, bersama gagak. Jangan berjaga malam sendirian."
     ],
     careful: [
       "Passive Perception cuma 9. Jangan jaga malam sendirian.",
       "AC 13 dan HP 21. Jangan jadi garis depan terlalu lama.",
-      "Ki cuma 3. Simpan satu untuk kabur atau Deflect Missiles.",
+      "Ki cuma 4. Simpan satu untuk kabur atau Deflect Missiles.",
       "Light crossbow-mu tidak punya bolt di inventory. Beli di toko Bildrath, atau pakai dart dulu.",
       "Senjata yang belum di-equip di inventory Roll20 tidak muncul saat bertarung. Equip mace-mu sebelum sesi."
     ]
   },
 
   jayn: {
-    asOf: 8,
-    stats: "AC 16 · HP 24 · Init +5 · Speed 25 · Sneak Attack 2d6",
+    asOf: 9,
+    stats: "AC 16 · HP belum dicatat (level 4) · Init +5 · Speed 25 · Sneak Attack 2d6",
     turn: [
       "Cari advantage atau pastikan ada teman di sebelah musuh, lalu tusuk atau lempar belati (+7, 1d4+5) untuk Sneak Attack +2d6. Di Roll20, klik serangan dagger finesse yang +7, bukan yang +1.",
       "Kalau belum bergerak: Steady Aim (bonus action) untuk advantage.",
@@ -139,11 +144,12 @@ window.GUIDES = {
       "Kamu membawa thieves' tools dan disguise kit. Pakai Fast Hands untuk membuka kunci sebagai bonus action."
     ],
     tonight: [
-      "Kamu pingsan setelah sengaja melukai diri, dan baru sadar sekitar satu jam lagi. Cek HP-mu di sheet setelah Healing Word dari Cha Garr.",
-      "Kamu yang membunuh Doru demi imbalan Bildrath. Pastikan imbalannya diambil, dan catat jumlahnya.",
-      "Pedagang perempuan yang membawa Doru ke utara adalah rivalmu. Ceritakan ke yang lain apa yang kamu tahu tentang dia.",
-      "Ireena tahu kamu yang membunuh Doru. Biarkan yang lain bicara dengannya dulu.",
-      "Sebelum berangkat, beli bedroll, waterskin, dan ransum. Kamu tidak punya satu pun."
+      "Kamu sekarang level 4. HP maksimal belum dicatat. Feat atau ability score belum dipilih.",
+      "Imbalan Bildrath sudah kamu terima: 100 gp. Kamu juga memegang surat dari Henric dan kuncinya.",
+      "Ireena menyerangmu dengan short sword (natural 20). Parriwimple yang menahannya. Jangan berbohong lagi padanya; kebohonganmu tadi gagal.",
+      "Di Vallaki, datangi toko rivalmu lewat belakang saat tutup dan minta \"the second ledger\". Kunci dari Henric membuka kotak di bawah konter.",
+      "Kamu yang menawar harga kuda dan kereta. Lakukan lagi di kemah Vistani.",
+      "Belum punya bedroll, waterskin, dan ransum. Beli di kemah Vistani."
     ],
     careful: [
       "HP-mu paling sedikit di party. Tetap di jarak jauh dan jangan jadi sasaran pertama, seperti waktu melawan serigala.",
@@ -154,8 +160,8 @@ window.GUIDES = {
   },
 
   "cha-garr": {
-    asOf: 8,
-    stats: "AC 18 · HP 24 · Init +0 · Speed 20 · DC mantra 14",
+    asOf: 9,
+    stats: "AC 18 · HP belum dicatat (level 4) · Init +0 · Speed 20 · DC mantra 14",
     turn: [
       "Ronde pertama: Spiritual Weapon (bonus action, tanpa concentration), lalu Sacred Flame (action).",
       "Ronde berikutnya: gerakkan Spiritual Weapon untuk menyerang lagi (bonus action), lalu Sacred Flame.",
@@ -169,7 +175,7 @@ window.GUIDES = {
       ["Spike Growth", "Level 2, concentration. Area duri radius 20 ft, 2d4 kerusakan per 5 ft yang dilewati. Bagus untuk menutup jalan ke Ireena."],
       ["Barkskin", "Level 2, concentration. AC target minimal 16. Lebih berguna untuk Bromli atau Dan Garr daripada untukmu."],
       ["Channel Divinity (1 kali per istirahat pendek)", "Turn Undead: mayat hidup dalam 30 ft harus save Wis atau lari. Charm Animals and Plants: hewan dan tumbuhan dalam 30 ft menjadi charmed."],
-      ["Slot mantra", "4 slot level 1, 2 slot level 2. Guidance (cantrip) untuk menambah 1d4 ke cek kemampuan teman."]
+      ["Slot mantra", "Di level 4: 4 slot level 1, 3 slot level 2, dan satu cantrip tambahan (belum dicatat yang mana). Guidance (cantrip) untuk menambah 1d4 ke cek kemampuan teman."]
     ],
     outside: [
       "Speak with Animals (ritual) untuk bicara dengan gagak berbulu biru. Animal Friendship untuk menenangkan hewan.",
@@ -177,11 +183,11 @@ window.GUIDES = {
       "Kamu bisa bahasa Infernal. Simpan informasi ini."
     ],
     tonight: [
-      "Hubunganmu dengan Sylvanus terasa tipis, seperti dijauhkan, sama seperti saat di depan cermin. Healing Word tetap bekerja. Beri tahu DM kalau rasanya berubah.",
-      "Kamu sudah memakai dua Healing Word (untuk Duff dan Jayn). Cek sisa slot di sheet sebelum pertarungan berikutnya.",
-      "Hanya kamu yang membaca kata-kata terakhir Doru: stop, please, father. Pastikan semua ingat.",
-      "Jangan sendirian di dekat cermin, dan jangan keluar sendirian.",
-      "Speak with Animals sebagai ritual (10 menit, tanpa slot) untuk bicara dengan gagak: apa yang ia lihat malam itu?"
+      "Kamu sekarang level 4: 4 slot level 1, 3 slot level 2, satu cantrip tambahan. HP maksimal belum dicatat. Feat atau ability score belum dipilih.",
+      "Desa Barovia tidak punya pendeta lagi. Kamu dan Duff yang bisa membuat air suci: ritual 1 sampai 3 jam, 25 gp dan satu slot level 1 per botol.",
+      "Hubunganmu dengan Sylvanus masih terasa dijauhkan. Beri tahu DM kalau rasanya berubah.",
+      "Guidance-mu membantu Jayn menawar di Bildrath. Pakai lagi di kemah Vistani.",
+      "Speak with Animals sebagai ritual untuk bicara dengan gagak: apa yang ia lihat malam itu, dan kenapa ia sedih?"
     ],
     careful: [
       "Shillelagh hanya bekerja dengan club atau quarterstaff, bukan warhammer.",

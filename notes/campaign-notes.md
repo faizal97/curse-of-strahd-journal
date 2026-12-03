@@ -149,3 +149,19 @@ Ireena tapped Bromli; long rest; mirror figure; Divine Sense found Seriach (hell
 - DM rulings: Divine Smite is not a spell (can pair with bonus-action spell); holy water at an enemy = action (improvised attack); flanking +2 to hit; Ready action uses action + reaction; unequipped Roll20 weapons don't show in combat.
 - DM: killing Doru and Donavich's death will matter later. Bildrath is now friendly (rewards, info). Ireena is upset with us. Ireena and Ismark are nominal Lathander worshippers. Sylvanus and Lathander are indifferent to each other.
 - Next session date: not set.
+
+## Session 9 (3 Dec 2026, from the session recording)
+
+- Bildrath's shop, ~1:30 pm. Jayn got 100 gp. Bildrath broke down at Donavich's death (Persuasion: Dan Garr 4, Duff 8, Jayn 15).
+- Doru came back ~3 months ago, not human. Bildrath never told Donavich; looted at night as cover to patrol by the church; made himself hated on purpose so blame would fall on him. Merchants with Vistani took Doru north.
+- Gifts: Doru's silver short sword engraved "Donavich, my father" (~110 gp; Van Richten's guide: wolves hate silver), held by Dan Garr. One holy water poured on Duff's bite; last 2 flasks of the village given to us (holder not recorded). 180 gp IOU from coffin maker Henrik van der Voort in Vallaki: collect and donate to the Vallaki church (holder not recorded).
+- Henric's letter to Jayn (held a year, Bildrath paid 20 gp to keep quiet): the merchant woman runs a shop on the Vallaki square in her own name, Henric keeps her books; money goes north (furs, oil, rope, Vistani guides for a mountain pass). She talks nightly to "the Kingmaker". Arrigal's people watch the shop: come to the back at closing, ask for "the second ledger". Key opens a box under the counter: what she took from Jayn's family, and the real accounts. Signed "H.".
+- Lore: red hair = bad omen in Barovia. "Pointy ears" = Vallaki slur (an eastern outcast; Rahadin, right hand of Strahd von Zarovich, the rulers). Dan Garr hides his ears. The three tavern women are Vistani.
+- Holy water: 1-3 h ritual, 25 gp + 1st-level slot, clean water; clerics and paladins can make it.
+- Duff's god: unnamed new god in Selune's Feywild moon pantheon. Hates greed, racism, the demonic. Kill undead, demons, devils, dark astral beings regardless. Worship: sit by a lake, look at the moon's reflection.
+- Vistani camp: ~2 h walk, right at the fork, down to a lake. Prices: riding horse 150, draft horse 100, carriage 200 gp. Walk 8 h, carriage 4 h, fast 2 h. Say the Indirovich family sent us, not Bildrath. Introduce Ireena (shy). Bromli Arcana 15: nomadic merchants use abjuration.
+- Ireena's house: she slapped Ismark; Jayn's Deception (9) failed; Ireena overheard everything, calls us devils. Persuasion 18 convinced Ismark, not Ireena. Ireena nat 20 on Jayn for 16; Parriwimple took it on his hand. Insight 17: she's angry at herself. We did not tell Ismark Donavich is dead. Jayn healed Parriwimple with a healing kit. Raven is sad.
+- Ireena (23) left with us at dusk with an explorer's pack, fine clothes and two short swords. Parriwimple stays.
+- DM epilogue (characters don't know): Ismark found Donavich, Feather Fall onto the altar. Bildrath took the blame, shop looted for villagers, stoned, survived. He loved Donavich's wife. Village has no cleric. Parriwimple alone in the fields with a Morninglord symbol and the rose. Barovia arc complete.
+- Level 4 for all. Duff 33 HP. Others' HP not recorded. Feat/ASI choices to be discussed before next session.
+- Next session: Thu 10 Dec 2026, 21:00.

@@ -3,103 +3,109 @@ window.CAMPAIGN = {
   title: "Curse of Strahd",
   table: "Meja kita di Roll20",
   // ISO date-time of the next game, or null when it isn't set yet.
-  nextSession: "2026-12-03T21:00:00+07:00",
+  nextSession: "2026-12-10T21:00:00+07:00",
 
   // Which session each part was last checked against. Run `node check.mjs` after every update:
   // anything older than the latest session in `sessions` is reported as outdated.
-  lastUpdate: { session: 8, date: "26 Nov 2026" },
-  reviewed: { leftOff: 8, nextSteps: 8, teamwork: 8, reminders: 8, threads: 8, quest: 8, party: 8, npcs: 8 },
+  lastUpdate: { session: 9, date: "4 Des 2026" },
+  reviewed: { leftOff: 9, nextSteps: 9, teamwork: 9, reminders: 9, threads: 9, quest: 9, party: 9, npcs: 9 },
 
   leftOff: {
-    session: 8,
-    text: "Tengah hari, di depan toko Bildrath. Doru sudah mati di tangan Jayn. Ireena mendengar semuanya dan lari sambil menangis. Lalu lonceng gereja berdentang satu kali: Father Donavich menggantung dirinya di tali lonceng.",
-    quote: "Satu dentang, satu jiwa."
+    session: 9,
+    text: "Senja jingga, di jalan keluar dari desa Barovia. Ireena akhirnya ikut, dengan bekal dan dua short sword dari Ismark. Parriwimple tinggal di desa. Tujuan pertama kita: kemah Vistani di tepi danau, dua jam jalan kaki.",
+    quote: "Setiap malam, kita menunggu pagi."
   },
 
   quest: {
     name: "Antar Ireena ke Vallaki dan temui Danica",
-    from: "Permintaan terakhir Kolyan agar Ireena dibawa ke tempat yang lebih aman. Ismark menyuruh kita menemui Danica di Vallaki, sekitar 14 jam jalan kaki. Setelah kematian Doru dan Donavich, Ireena marah pada kita, jadi kita perlu bicara dengannya dulu."
+    from: "Permintaan terakhir Kolyan agar Ireena dibawa ke tempat yang lebih aman. Ireena sekarang ikut bersama kita atas kemauannya sendiri, berkat Parriwimple dan Ismark, walau ia masih belum menyukai kita. Langkah pertama: cari kereta atau kuda di kemah Vistani, lalu ke Vallaki dan temui Danica."
   },
 
   // What the table could do next, grouped by when. Only uses what we've seen at the table.
   nextSteps: [
     {
-      when: "Di awal sesi berikutnya, di depan toko Bildrath",
+      when: "Di kemah Vistani, di tepi danau",
       steps: [
-        "Pastikan Jayn aman. Ia pingsan sekitar satu jam. Medicine DC 10 bisa membangunkannya lebih cepat. Siapa yang membawanya dari gereja belum dicatat.",
-        "Ambil imbalan dari Bildrath untuk Doru. Tanya juga apa yang ia tahu tentang pedagang perempuan yang membawa Doru ke utara, dan apa yang ada di sana.",
-        "Putuskan bersama: apakah kita memberi tahu Ismark soal Doru dan Donavich, dan siapa yang bicara. Donavich meminta kita tidak melaporkannya, tapi ia sudah meninggal.",
-        "Kembali ke gereja: turunkan jasad Donavich, dan putuskan apa yang dilakukan dengan jasad Doru di ruang bawah tanah."
+        "Dari desa jalan lurus, ambil kanan di pertigaan, lalu turun ke arah danau. Sekitar dua jam jalan kaki. Berangkat sebelum gelap benar, atau bermalam di jalan dan jaga berdua-dua.",
+        "Bilang kita dikirim keluarga Indirovich. Jangan sebut nama Bildrath: mereka mengenalnya, tapi tidak dengan baik.",
+        "Perkenalkan Ireena. Ia pemalu dan tidak akan memperkenalkan diri sendiri. Sepakati dulu ceritanya, misalnya kita pengawalnya.",
+        "Harga wajar menurut Bildrath: kuda tunggang 150 gp, kuda penarik 100 gp, kereta 200 gp (terpisah). Dua kuda memotong perjalanan seperempat sampai setengahnya. Jalan kaki 8 jam, berkereta 4 jam, cepat 2 jam. Gabungan emas kita sekitar 510 gp.",
+        "Vistani pedagang: baik di atas kertas, tapi ikut ke mana uang pergi. Mereka biasanya memakai sihir abjuration (pelindung, penangkal, kutukan). Jangan memancing ribut.",
+        "Tanyakan dengan hati-hati soal Arrigal. Orang-orangnya mengawasi toko pedagang perempuan di Vallaki."
       ]
     },
     {
-      when: "Soal Ireena",
+      when: "Di perjalanan",
       steps: [
-        "Cari Ireena. Ia teman Doru sejak kecil dan mendengar semuanya dari balik pintu. Dengarkan dulu, jangan membela diri.",
-        "Gambar di kalung Doru dibuat oleh Ireena. Kalung itu masih ada di gereja bersama Donavich. Pertimbangkan untuk memberikannya kepada Ireena.",
-        "Jayn sebaiknya tidak ikut bicara dulu. Ireena tahu siapa yang membunuh Doru.",
-        "Baru setelah itu bicara soal Vallaki. Ia sejak awal tidak ingin pergi, dan sekarang alasannya bertambah."
+        "Pedang perak Doru sekarang dipegang Dan Garr. Hati-hati menunjukkannya di depan Ireena: itu pedang teman yang kita bunuh.",
+        "Dan Garr tutupi telinganya sebelum masuk Vallaki. \"Pointy ears\" di sana adalah hinaan.",
+        "Pilih feat atau tambahan ability score level 4 (rencananya dibahas bersama sebelum sesi). Kata DM, pilihan yang asal-asalan bisa membuat pertarungan jadi berat.",
+        "Berkemah sebelum gelap. Serigala di sini tidak gentar pada api."
       ]
     },
     {
-      when: "Sebelum berangkat ke Vallaki",
+      when: "Sesampainya di Vallaki",
       steps: [
-        "Istirahat dulu. Duff tinggal 11 dari 25 HP, Jayn pingsan, dan slot mantra Duff dan Cha Garr sudah terpakai.",
-        "Temui Mary: nama anaknya, ciri-cirinya, dan sejak kapan hilang, supaya gagak tahu apa yang dicari.",
-        "Baca surat jalan dari meja Kolyan bersama-sama, dan catat siapa yang menyimpannya.",
-        "Tanya Dan Garr: dari Seriach, Sykane, dan Zantras, siapa yang menginginkan jiwa, siapa yang menginginkan kepala, dan siapa sang kingmaker?",
-        "Belanja di toko Bildrath, sekarang ia di pihak kita: ransum (juga untuk Ireena dan gagak), bedroll dan waterskin untuk Jayn, bolt untuk Dan Garr, minyak lampu. Tanyakan kuda atau gerobak.",
-        "Berangkat sepagi mungkin. 14 jam jalan kaki berarti setidaknya satu malam di jalan. Berkemah sebelum gelap, jaga malam berdua-dua."
+        "Temui Danica, sesuai pesan Ismark.",
+        "Tagih utang 180 gp dari Henrik van der Voort, pembuat peti mati, lalu serahkan semuanya ke gereja di Vallaki.",
+        "Toko pedagang perempuan ada di alun-alun, atas namanya sendiri. Jangan lewat depan. Datang ke belakang saat tutup dan minta \"the second ledger\". Henric yang akan mengerti.",
+        "Kunci dari Henric membuka kotak di bawah konter. Isinya apa yang diambil pedagang itu dari keluarga Jayn, dan pembukuan aslinya.",
+        "Cari gereja di sana. Desa Barovia sekarang tanpa pendeta; mungkin ada yang bisa dikirim ke sana."
       ]
     }
   ],
 
   // Who to lean on for what, from everyone's character sheet.
   teamwork: [
-    { need: "Melawan mayat hidup", who: "Duff memakai Divine Smite, 3d8 radiant melawan mayat hidup. Satu tebasan ke Doru mencapai 24 damage. Cha Garr memakai Turn Undead dan Sacred Flame." },
+    { need: "Melawan mayat hidup", who: "Duff memakai Divine Smite, 3d8 radiant melawan mayat hidup. Satu tebasan ke Doru mencapai 24 damage. Cha Garr memakai Turn Undead dan Sacred Flame. Dua botol air suci terakhir dari desa juga ada pada kita." },
     { need: "Melawan iblis (fiend)", who: "Duff memakai Turn the Faithless untuk mengusir fey dan iblis dalam 30 ft dan membuka wujud aslinya. Divine Smite juga 3d8 melawan iblis." },
+    { need: "Melawan serigala dan sejenisnya", who: "Dan Garr membawa pedang perak Doru. Menurut buku pegangan Van Richten yang pernah dibaca Bildrath, serigala dan yang lebih besar membenci perak." },
     { need: "Merasakan yang tak terlihat", who: "Duff memakai Divine Sense: mayat hidup, iblis, celestial, dan tempat yang suci atau dinodai dalam 60 ft." },
-    { need: "Ada yang tumbang", who: "Cha Garr memakai Healing Word dari jarak 60 ft sebagai bonus action. Duff memakai Lay on Hands, 15 HP per istirahat panjang. Tanpa sihir: Medicine DC 10." },
+    { need: "Ada yang tumbang", who: "Cha Garr memakai Healing Word dari jarak 60 ft sebagai bonus action. Duff memakai Lay on Hands, 20 HP per istirahat panjang di level 4. Tanpa sihir: Medicine DC 10, atau healing kit seperti yang dipakai Jayn untuk Parriwimple." },
+    { need: "Membuat air suci", who: "Cha Garr atau Duff. Ritual 1 sampai 3 jam (Religion), 25 gp dan satu slot mantra level 1 per botol, dengan air bersih." },
     { need: "Sneak Attack Jayn", who: "Berdiri di sebelah musuh yang diserang Jayn. Teman dalam 5 ft dari musuh sudah cukup untuk Sneak Attack. Mengapit musuh juga memberi +2 untuk kena (house rule)." },
-    { need: "Menjaga Ireena", who: "Duff berdiri di sebelahnya (AC 18, Sentinel). Cha Garr bisa menutup jalan dengan Spike Growth." },
+    { need: "Menjaga Ireena", who: "Duff berdiri di sebelahnya (AC 18, Sentinel). Cha Garr bisa menutup jalan dengan Spike Growth. Ireena sendiri bisa bertarung: ia membawa dua short sword." },
     { need: "Diserang panah dari jauh", who: "Dan Garr bisa menangkis panah dengan Deflect Missiles dan paling cepat mengejar pemanah." },
     { need: "Pintu terkunci atau jebakan", who: "Jayn. Thieves' tools dan Sleight of Hand +7." },
-    { need: "Bicara dengan gagak", who: "Cha Garr merapal Speak with Animals sebagai ritual, 10 menit, tanpa memakai slot mantra. Duff juga bisa, tapi memakai slot." },
+    { need: "Bicara dengan hewan", who: "Cha Garr merapal Speak with Animals sebagai ritual, 10 menit, tanpa memakai slot mantra. Duff juga bisa, tapi memakai slot. Bromli bisa membaca perasaan gagak dengan Animal Handling." },
     { need: "Bertarung dalam gelap", who: "Bromli, Cha Garr, dan Dan Garr punya darkvision. Jayn dan Duff butuh obor." },
-    { need: "Bicara dan membujuk", who: "Duff, Persuasion +5. Cha Garr bisa menambah Guidance (+1d4). Yang lain bisa membantu supaya lemparannya dapat advantage." },
-    { need: "Belanja di toko Bildrath", who: "Gabungan emas kita sekitar 410 gp menurut sheet: Bromli 130, Duff 110, Dan Garr 100, Jayn 60, Cha Garr 10. Imbalan untuk Doru belum diambil." }
+    { need: "Bicara dan membujuk", who: "Duff, Persuasion +5, dan Jayn, yang menawar harga kuda di Bildrath. Cha Garr bisa menambah Guidance (+1d4). Yang lain bisa membantu supaya lemparannya dapat advantage." },
+    { need: "Pengetahuan sihir", who: "Bromli mengenali sihir para pedagang pengembara (Arcana). Di party kita tidak ada wizard atau sorcerer." }
   ],
 
   // Things the table tends to forget.
   reminders: [
-    "Doru sudah mati, dibunuh Jayn. Father Donavich menggantung diri setelahnya. Kata DM, keduanya akan berdampak ke cerita nanti.",
-    "Ireena teman Doru sejak kecil, dan ia mendengar semuanya. Ia marah pada kita, walau belum tentu menyalahkan kita sepenuhnya.",
-    "Bildrath sekarang di pihak kita. Ia bisa memberi imbalan dan informasi.",
-    "Belum ada istirahat panjang sejak pagi. Duff 11 dari 25 HP, Jayn pingsan sampai sekitar satu jam lagi.",
-    "Hubungan Cha Garr dengan Sylvanus terasa tipis, seperti dijauhkan. Rasanya sama dengan saat ia melihat cermin.",
-    "Gereja tidak lagi dinodai, tapi juga tidak diberkati. Lathander hanya melihat dari jauh.",
+    "Semua sudah level 4. HP maksimal naik, tapi HP saat ini tidak otomatis penuh. Feat atau ability score belum dipilih.",
+    "Ireena ikut, tapi belum menyukai kita. Ia mendengar semuanya di gereja, dan menganggap kita membunuh Doru karena dendam. Ia sempat menyerang Jayn.",
+    "Ismark belum tahu dari kita bahwa Father Donavich sudah meninggal. Kita bilang Donavich ingin sendiri dan beristirahat.",
+    "Desa Barovia sekarang tanpa pendeta dan tanpa penyembuh. Mulai besok tidak ada lagi yang memberkati pintu-pintu rumah dengan air suci.",
+    "Di Barovia, rambut merah dianggap pertanda buruk. Itu sebabnya Ireena tidak punya banyak teman.",
+    "Di Vallaki, \"pointy ears\" adalah hinaan. Dan Garr sebaiknya menutup telinganya.",
+    "Keluarga von Zarovich menguasai tanah ini, dan Rahadin adalah tangan kanan Lord Strahd. Kata Bildrath: jangan cari masalah dengan mereka.",
     "Seriach (hellhound), Sykane (di balik cermin), dan Zantras ada di sekitar ruangan jasad Kolyan. Satu menginginkan jiwa, satu menginginkan kepala, satu adalah kingmaker. Jangan terima tawaran apa pun dari mereka.",
     "Duff selalu merasa ada yang mengawasinya.",
     "House rule: menyiramkan air suci ke musuh memakai action (improvised attack), bukan bonus action.",
     "House rule: mengapit musuh (flanking) memberi +2 untuk kena.",
     "Divine Smite bukan mantra. Duff boleh memakai Divine Smite dan mantra bonus action seperti Shield of Faith di giliran yang sama.",
+    "Naik kereta tidak dihitung sebagai istirahat pendek.",
     "Gagak ikut kita selama diberi makan. Bawa daging atau ransum ekstra.",
-    "Vallaki 14 jam jalan kaki. Kita pasti bermalam di jalan.",
     "Serigala di sini tidak gentar pada api, dan pemanah tanpa daging di jarinya masih berkeliaran di hutan."
   ],
 
   threads: [
-    "Siapa pedagang perempuan yang membawa Doru dan anak-anak muda desa ke utara? Jayn mengenalinya sebagai rivalnya.",
+    "Siapa pedagang perempuan itu? Ia membuka toko di alun-alun Vallaki atas namanya sendiri, membeli bulu, minyak, tali, dan pemandu Vistani untuk sebuah celah gunung di utara. Jayn mengenalinya sebagai rivalnya.",
+    "Apa yang diambil pedagang itu dari keluarga Jayn?",
+    "Siapa \"the Kingmaker\" yang diajak bicara pedagang itu setiap malam? Apakah sama dengan Zantras, sang kingmaker?",
+    "Siapa Henric, dan kenapa ia menulis \"aku bersamanya, jangan percaya separuh pertama kalimat itu\"?",
+    "Siapa Arrigal, dan kenapa orang-orangnya mengawasi toko itu?",
     "Apa yang ada di utara, dan makhluk apa yang menggigit lengan Doru berkali-kali?",
-    "Apa maksud kata-kata terakhir Doru: stop, please, father?",
     "Kenapa doa Donavich tidak lagi didengar Lathander, dan kenapa orang-orang yang ia doakan justru bermimpi buruk?",
     "Siapa atau apa yang menjauhkan Sylvanus dari Cha Garr?",
-    "Bagaimana sikap Ireena pada kita sekarang? Apakah ia masih mau ke Vallaki?",
-    "Apakah kita memberi tahu Ismark tentang Doru dan Donavich?",
-    "Apa imbalan dan informasi yang akan diberikan Bildrath?",
+    "Hal apa di masa lalu yang membuat Ireena merasa semua ini juga salahnya?",
     "Siapa Seriach, Sykane, dan Zantras? Mana yang menginginkan jiwa, mana yang menginginkan kepala, dan siapa sang kingmaker?",
     "Siapa yang terus mengawasi Duff, dan apakah ia sama dengan penulis jurnal ini?",
     "Siapa Danica di Vallaki? Apakah ia salah satu dari dua pendeta kuat yang disebut?",
+    "Siapa Lord Strahd von Zarovich dan Rahadin, tangan kanannya?",
     "Di mana anak Mary?",
     "Apa yang dilihat gagak malam itu, dan apa yang sebenarnya menabrak jendela di sesi 4?",
     "Apa isi surat jalan dari meja Kolyan, siapa yang menyimpannya, dan nama siapa yang dikenali salah satu dari kita?",
@@ -107,24 +113,24 @@ window.CAMPAIGN = {
     "Apakah yang meminta Bromli membuka pintu malam itu benar-benar Ireena dan Ismark?",
     "Di mana pedang cadangan hadiah dari Kolyan?",
     "Kenapa mayat hidup itu hanya mengincar Kolyan?",
-    "Kenapa para wanita Vistani membenci Ismark?"
+    "Kenapa para wanita Vistani di kedai membenci Ismark?"
   ],
 
   party: [
-    { id: "bromli", short: "Bromli", name: "Bromli \"Never Knock\" Beerhammer", img: "img/bromli.webp", cls: "Dwarf Gunung · Barbarian 3 (Path of the Beast)",
-      note: "Si pemabuk yang datang lewat gerbang. Dari keluarga penambang Gold and Hammer Company. Berjaga sendirian di giliran ketiga, mencegah Ireena membuka pintu depan pagi itu.",
+    { id: "bromli", short: "Bromli", name: "Bromli \"Never Knock\" Beerhammer", img: "img/bromli.webp", cls: "Dwarf Gunung · Barbarian 4 (Path of the Beast)",
+      note: "Si pemabuk yang datang lewat gerbang. Dari keluarga penambang Gold and Hammer Company. Berjaga sendirian di giliran ketiga, mencegah Ireena membuka pintu depan pagi itu. Paham sedikit tentang sihir para pedagang pengembara, dan bisa membaca perasaan gagak.",
       role: "Pemukul utama. Rage dan greataxe. Bisa melihat dalam gelap." },
-    { id: "cha-garr", short: "Cha Garr", name: "Cha Garr", img: "img/cha-garr.webp", cls: "Half-Elf · Cleric 3 (Nature Domain)",
+    { id: "cha-garr", short: "Cha Garr", name: "Cha Garr", img: "img/cha-garr.webp", cls: "Half-Elf · Cleric 4 (Nature Domain)",
       note: "Si ulama yang merasakan sihir tua di batu-batu Barovia. Anak di balik jendela hanya bicara padanya. Melihat sosok besar di belakangnya lewat cermin di ruangan jasad Kolyan. Satu-satunya yang membaca kata-kata terakhir Doru. Di gereja Lathander, ia merasakan Sylvanus dijauhkan darinya.",
       role: "Penyembuh dan pengusir mayat hidup. Turn Undead, Healing Word, Spike Growth, bisa bicara dengan hewan." },
-    { id: "dan-garr", short: "Dan Garr", name: "Dan Garr", img: "img/dan-garr.webp", cls: "Half-Elf · Monk 3 (Way of the Open Hand)",
-      note: "Si biarawan yang seolah sudah berdamai dengan kematian. Mendengar sesuatu menabrak jendela di sesi 4. Tahu sedikit tentang Seriach, Sykane, dan Zantras. Orang yang ditanya Father Donavich soal dosa seorang ayah.",
+    { id: "dan-garr", short: "Dan Garr", name: "Dan Garr", img: "img/dan-garr.webp", cls: "Half-Elf · Monk 4 (Way of the Open Hand)",
+      note: "Si biarawan yang seolah sudah berdamai dengan kematian. Mendengar sesuatu menabrak jendela di sesi 4. Tahu sedikit tentang Seriach, Sykane, dan Zantras. Orang yang ditanya Father Donavich soal dosa seorang ayah. Telinganya yang runcing akan jadi masalah di Vallaki, jadi ia mulai menutupnya dengan tudung.",
       role: "Paling cepat (40 ft). Deflect Missiles untuk menangkis panah. Bisa melihat dalam gelap." },
-    { id: "jayn", short: "Jayn", name: "Jayn Azza", img: "img/jayn.webp", cls: "Halfling · Rogue 3 (Thief)",
-      note: "Si pencuri yang tak percaya siapa pun. Membobol kunci meja Kolyan. Membunuh Doru demi imbalan Bildrath, lalu sengaja melukai diri sampai pingsan.",
+    { id: "jayn", short: "Jayn", name: "Jayn Azza", img: "img/jayn.webp", cls: "Halfling · Rogue 4 (Thief)",
+      note: "Si pencuri yang tak percaya siapa pun. Membobol kunci meja Kolyan. Membunuh Doru demi imbalan Bildrath, lalu sengaja melukai diri sampai pingsan. Menerima 100 gp dan sepucuk surat setahun lalu dari \"H.\" tentang rivalnya. Ireena menyerangnya; Parriwimple yang menahan pedangnya.",
       role: "Kunci, jebakan, menyelinap. Sneak Attack. Butuh cahaya, tidak punya darkvision." },
-    { id: "duff", short: "Duff", name: "Duff Tareezy", img: "img/duff.webp", cls: "Human · Paladin 3 (Oath of the Ancients)",
-      note: "Paladin Evergreen Dawn. Bergabung di malam panjang itu. Divine Sense-nya menemukan tiga nama di ruangan jasad Kolyan, dan sejak itu ia selalu merasa diawasi. Hampir tumbang melawan Doru, lalu membalas dengan Divine Smite 24 damage.",
+    { id: "duff", short: "Duff", name: "Duff Tareezy", img: "img/duff.webp", cls: "Human · Paladin 4 (Oath of the Ancients)",
+      note: "Paladin Evergreen Dawn. Bergabung di malam panjang itu. Divine Sense-nya menemukan tiga nama di ruangan jasad Kolyan, dan sejak itu ia selalu merasa diawasi. Hampir tumbang melawan Doru, lalu membalas dengan Divine Smite 24 damage. Dewanya dewa baru di bawah panteon Selûne, dewi bulan dari Feywild.",
       role: "Pelindung Ireena. AC 18, Sentinel, Divine Smite, Lay on Hands, Turn the Faithless." }
   ],
 
@@ -268,6 +274,54 @@ Saat Cha Garr membuka pintu depan, Ireena berdiri di sana. Ia sudah mendengar se
 Sekitar lima menit kemudian, kira-kira tengah hari, kita tiba di depan toko Bildrath. Lonceng gereja berdentang satu kali, terdengar ke seluruh desa. Father Donavich menggantung dirinya dengan tali sutra di mekanisme lonceng. Tali itu sudah tersedia di sudut gereja, dan kita bisa saja melihatnya.
 
 Kata DM, membunuh Doru adalah pilihan besar yang akan berdampak ke cerita nanti, begitu juga kematian Donavich. Bildrath akan senang mendengar kabar ini, dan bisa memberi kita imbalan dan informasi. Ireena adalah teman Doru. Ia sekarang marah pada kita, walau belum tentu menyalahkan kita sepenuhnya.`
+    },
+    {
+      n: 9, date: "3 Des 2026", title: "Meninggalkan Desa Barovia", lang: "id", fromTable: true,
+      text: `Jurnal belum menulis sesi ini. Ini ditulis dari rekaman sesi.
+
+Sekitar setengah dua siang, kita semua masuk ke toko Bildrath. Ia sedang membereskan barang dan tersenyum lebar melihat kita. Jayn menagih janjinya, dan Bildrath langsung menyerahkan sekantong 100 gp. Tapi ia sempat mendengar lonceng gereja berdentang satu kali.
+
+Kita memberitahunya bahwa Father Donavich mengakhiri hidupnya. Gelas di tangan Bildrath jatuh. Tangannya gemetar, bibirnya bergetar, matanya merah. Ia hanya meminta anaknya, katanya, bukan ayahnya. Kenapa kita tidak menahannya, mengikatnya, atau membujuknya? Kita menjelaskan bahwa Doru menyerang kita habis-habisan, dan bahwa kita tidak tahu seberapa dalam kesedihan Donavich. Kata DM, Bildrath tidak kehilangan seorang pendeta. Ia kehilangan seorang teman, orang yang selalu ia datangi saat punya masalah.
+
+Lalu Bildrath bercerita. Doru pulang sekitar tiga bulan lalu, lusuh dan penuh luka, langsung ke gereja, dan Donavich menerimanya. Bildrath tahu itu bukan manusia lagi: Doru menabrak tembok dan tetap segar. Ia tidak pernah membicarakannya dengan Donavich, karena Donavich pasti akan memohon, bahkan bersujud, dan Bildrath tidak akan tega. Ia menjarah barang orang mati di malam hari supaya punya alasan berpatroli di depan gereja, memastikan Doru tidak lepas. Ia sengaja membuat Donavich dan Ismark membencinya, supaya kalau suatu hari mereka menemukan Doru, kesalahan bisa dialihkan kepadanya. Semua itu sia-sia sekarang. Ia berjanji akan menjaga supaya warga desa tidak menyalahkan kita, dan meminta kita bilang tidak pernah turun ke ruang bawah tanah gereja.
+
+Siapa yang membawa Doru ke utara? Beberapa pedagang, kata Bildrath, ditemani orang Vistani. Vistani memang suka menemani orang asing.
+
+Imbalan Bildrath bukan hanya uang. Ia mengeluarkan short sword perak yang dijatuhkan Doru. Ia menyimpannya karena masih berharap Doru kembali seperti dulu. Bentuknya rumit, dan di bilahnya ada ukiran kecil: Donavich, my father. Taksirannya sekitar 110 gp. Bildrath pernah membaca buku pegangan Van Richten waktu kecil: serigala, dan yang lebih besar dari serigala, membenci perak.
+
+Bildrath juga memberi tahu kita bahwa di Barovia rambut merah dianggap pertanda buruk. Orang tua yang kolot akan meludah untuk menolak sial. Itu sebabnya Ireena tidak punya banyak teman. Kepada Dan Garr ia menyarankan menutup telinga. Vallaki bukan kota yang menerima hal baru, dan di sana "pointy ears" adalah hinaan, dipakai untuk seseorang yang dikucilkan di bagian timur kota, dan untuk Rahadin, tangan kanan Lord Strahd von Zarovich. Keluarga von Zarovich menguasai tanah ini. Jangan cari masalah dengan mereka. Dan Garr menarik tudungnya. Soal jasad Doru dan Donavich, Bildrath akan mengurusnya.
+
+Duff bertanya-tanya apakah Bildrath benar-benar tulus. Ia membaca wajahnya: sedih, dan marah, tapi pada dirinya sendiri, sambil berusaha tetap terlihat profesional.
+
+Lalu Bildrath mengeluarkan tiga botol air suci. Satu langsung ia siramkan ke leher Duff, bekas gigitan Doru. Dua lainnya adalah yang terakhir di desa ini, setara dengan nyawa 180 warganya, dan ia memberikannya kepada kita. Air suci bukan untuk diminum. Donavich butuh sekitar tiga jam untuk membuat satu botol, dan setiap pagi ia memercikkannya ke pintu-pintu rumah. Mulai besok tidak ada lagi yang melakukannya. Bildrath tidak mau menyentuhnya: tangannya terlalu penuh dosa, katanya, airnya akan menghitam.
+
+Ada satu lagi. Setahun lalu seseorang menitipkan surat untuk Jayn kepada Bildrath, dengan 20 gp sebagai uang tutup mulut. Pengirimnya Henric, salah satu yang membawa Doru ke utara bersama pedagang perempuan itu dan banyak orang Vistani, di antaranya Arrigal. Isi suratnya: pedagang itu membuka toko di alun-alun Vallaki atas namanya sendiri. Henric memegang pembukuannya, dan belakangan uangnya mengalir ke utara: bulu, minyak, tali, dan pemandu Vistani untuk sebuah celah gunung. Setiap malam pedagang itu bicara dengan sesuatu yang ia sebut "the Kingmaker". Henric tidak yakin pedagang itu tahu bahwa sesuatu itu menjawab. Orang-orang Arrigal mengawasi tokonya: jangan datang lewat depan, datang ke belakang saat tutup dan minta "the second ledger". Kunci yang ia titipkan membuka kotak di bawah konter, berisi apa yang diambil pedagang itu dari keluarga Jayn dan pembukuan yang asli. Tiga wanita di kedai yang kita temui ternyata juga Vistani. Kita belum pernah bertanya siapa mereka.
+
+Soal kendaraan ke Vallaki: satu-satunya kuda di desa milik Ismark. Sekitar dua jam jalan kaki dari desa, lurus lalu ambil kanan di pertigaan dan turun ke arah danau, ada kemah Vistani. Mereka baik di atas kertas, tapi pedagang sejati: baiknya tergantung ke mana uang pergi. Jayn, dibantu Guidance Cha Garr, membujuk Bildrath menyebut harga wajar: kuda tunggang 150 gp, kuda penarik 100 gp, dan kereta 200 gp. Dua kuda memotong perjalanan seperempat sampai setengahnya. Jangan sebut nama Bildrath di sana. Bilang saja kita dikirim keluarga Indirovich, dan perkenalkan Ireena, karena ia pemalu. Bromli mengingat dari perjalanannya bahwa pedagang pengembara seperti itu biasanya memakai sihir abjuration: pelindung, penangkal, dan kutukan.
+
+Terakhir, Bildrath memberi kita surat utang 180 gp atas nama Henrik van der Voort, pembuat peti mati di Vallaki, yang berutang alat, paku, dan upah kepadanya. Tagih uangnya dan serahkan ke gereja di Vallaki. Ini Henrik yang lain, bukan pengirim surat.
+
+Kita juga bertanya soal kata-kata terakhir Doru. Menurut Bildrath, Doru mungkin ingin ayahnya berhenti menjaganya dan berhenti tersiksa. Atau berhenti menjadi pendeta, sesuatu yang dari dulu tidak disukai Doru, apalagi warga desa sudah tidak percaya pada Tuhan.
+
+Kita mengajak Parriwimple menemui Ireena. Ia melirik Bildrath minta izin, lalu ikut sambil membawa setangkai mawar merah. Saat pintu toko tertutup di belakang kita, terdengar Bildrath memukul meja dan gelas-gelas pecah. Ia mengumpat. Ia sudah berjanji pada Donavich untuk menjaga Doru, bahkan rela jadi orang jahat supaya Doru mau ikut dengannya dan belajar berdagang. Sekarang anaknya mati, ayahnya juga. Bagaimana ia minta maaf pada istri Donavich di alam sana? Lalu ia menangis di balik konter, menatap semua barang jarahannya.
+
+Di depan rumahnya, Ireena menggedor pintu dan menampar Ismark: kenapa abangnya memanggil orang-orang seperti kita? Ismark memeluknya. Parriwimple berlari menghampiri dengan mawarnya, dan Ireena memeluknya sambil menangis. Ismark melihat kita, tidak marah, hanya bingung.
+
+Jayn mencoba menjelaskan: Doru mati di tangannya, tapi untuk membela diri, dan ia pingsan sebelum semuanya selesai. Kebohongannya tidak berhasil. Ireena membentak dalam bahasa Inggris: you killed him out of spite. Ia baru pulang dari makam ayahnya dan ingin berterima kasih pada Donavich, lalu mendengar semua pembicaraan kita di gereja. Doru tetap temannya, teman Parriwimple, dan anak Donavich yang selama ini menjaganya. Kita setan, katanya. Duff dan Dan Garr menjelaskan urutan kejadiannya: Donavich meminta tolong, Doru langsung menyerang Duff sampai berdarah, dan kita membela diri. Bujukan kita (18) berhasil, tapi yang luluh Ismark, bukan Ireena.
+
+Ireena menghunus short sword dan menyerang Jayn. Natural 20, 16 damage. Parriwimple memakai reaksinya dan menahan ujung pedang itu dengan tangannya. Tangannya tertusuk. Sambil menahan sakit ia memeluk Ireena dan menurunkan pedangnya: jangan jahat sama mereka, mereka sudah baik sama Paman Bildrath, orang baik kan disayang Tuhan. Duff dan Jayn melihat mata Ireena (Insight 17): marahnya lebih kepada dirinya sendiri. Ia merasa semua ini juga salahnya, karena sesuatu di masa lalu.
+
+Ismark bilang ia sudah bisa menebak. Setiap malam dan pagi ia berjaga, dan kadang mendengar suara Doru samar-samar. Tapi sebagai kepala desa ia tidak akan mendobrak gereja. Kita melakukan apa yang tidak sanggup dilakukan Donavich. All of you did well, katanya. Ia ingin menjenguk Donavich. Kita tidak memberitahunya bahwa Donavich sudah meninggal. Kita bilang Donavich ingin sendiri dan butuh istirahat, dan Ismark setuju membiarkannya.
+
+Jayn membalut tangan Parriwimple dengan healing kit. Parriwimple berterima kasih, lalu dengan polosnya mengusap air mata Ireena dengan mawar itu. Gagak berbulu biru hinggap di bahu salah satu dari kita. Bromli membaca perasaannya: kecewa dan sedih.
+
+Ismark tidak bisa menemani kita ke kemah Vistani; ia harus tetap di desa. Kepada Ireena ia berkata: benci perbuatannya, jangan benci orangnya. Mereka tetap orang yang menyelamatkan kita. Pergilah, belajar dari mereka, dan serahkan desa ini pada abang dan Father Donavich. Parriwimple menambahkan bahwa kita orang baik. Paman Bildrath yang biasanya marah-marah tadi sampai ingin minum gara-gara kita.
+
+Ireena, masih menangis, meminta Parriwimple tinggal dan menjaga desa bersama Doru. Ia akan mengirim surat dari Vallaki. Ismark mengemas bekal untuknya: explorer's pack, pakaian bagus untuk menghadapi kaum bangsawan, dan dua short sword. Ireena memutuskan ikut. Kita menitipkan salam untuk Father Donavich, dan pergi dari desa di bawah langit senja yang jingga.
+
+Penutup dari DM, yang tidak diketahui karakter kita: keesokan paginya Ismark sadar Donavich tidak berdoa dan tidak memercikkan air suci. Bildrath, yang tidak tidur semalaman, sengaja mengajaknya ribut supaya ia tidak masuk gereja. Tapi Ismark masuk, menemukan Donavich tergantung, dan menurunkannya dengan Feather Fall hingga terbaring di atas altar. Bildrath memilih menanggung semua kesalahan. Ia meminta Ismark menjarah tokonya dan membagikan isinya kepada warga sebagai hukuman. Ia dirajam, tapi selamat, dan hatinya sedikit lebih lega. Bildrath ternyata mencintai istri Donavich. Sekarang benteng terakhir desa itu hanya mereka berdua, tanpa pendeta dan tanpa penyembuh. Parriwimple duduk sendirian di sawah, memegang simbol suci Morninglord di tangan kiri dan mawar kesukaan Ireena di tangan kanan, membayangkan teman-temannya masih bermain di sisinya.
+
+Dengan ini babak desa Barovia selesai. Kita kehilangan dua nyawa hari ini, tapi menyelamatkan 180 lainnya. Semua naik ke level 4. Kata DM: fajar yang kita kejar akan selalu didahului malam.`
     }
   ],
 
@@ -275,13 +329,13 @@ Kata DM, membunuh Doru adalah pilihan besar yang akan berdampak ke cerita nanti,
     { name: "Kolyan Indirovich", role: "Burgomaster desa Barovia", status: "dead", fate: "Gugur mempertahankan desa, sesi 2. Dimakamkan di gereja di atas bukit, sesi 6.", img: "img/kolyan.png",
       text: "Ayah Ismark dan Ireena. Ahli pedang dan panah yang setia pada Dewa Morninglord. Ia menyelamatkan kita dari kepungan serigala, lalu gugur mempertahankan desa. Ia meminta agar Ireena dibawa ke tempat yang lebih aman. Ia dimakamkan tanpa mantra atau berkat, dan sesuatu tampaknya tertarik pada jasadnya." },
     { name: "Ireena Kolyana", role: "Putri Kolyan", img: "img/ireena.webp",
-      text: "Adik Ismark. Ia menyaksikan ayahnya mati dan tetap berdiri tegak. Lebih suka pedangnya sendiri, yang ia pakai sejak kecil. Teman masa kecil Doru, dan ia yang menggambar Doru bersama ayahnya. Mendengar semuanya dari balik pintu gereja, lalu lari sambil menangis. Sekarang marah pada kita. Akan kita antar ke Vallaki, walau dalam hatinya ia tidak ingin pergi." },
+      text: "Adik Ismark. Ia menyaksikan ayahnya mati dan tetap berdiri tegak. Lebih suka pedangnya sendiri, yang ia pakai sejak kecil. Teman masa kecil Doru, dan ia yang menggambar Doru bersama ayahnya. Mendengar semuanya dari balik pintu gereja. Menyerang Jayn dengan short sword (natural 20), tapi Parriwimple menahannya. Marahnya lebih pada dirinya sendiri. Akhirnya ikut kita ke Vallaki, membawa dua short sword dan bekal dari Ismark. Umurnya 23. Rambut merahnya dianggap pertanda buruk di Barovia." },
     { name: "Ismark Kolyanovich", role: "Putra Kolyan, kini kepala keluarga", img: "img/ismark.webp",
-      text: "Melucu untuk menutupi rasa takutnya. Bukan petarung terbaik, tapi rela melakukan apa saja demi Ireena. Biasa memakai pedang keluarga Indirovich. Menyuruh kita menemui Danica di Vallaki, dan ingin memeriksa keadaan desa." },
+      text: "Melucu untuk menutupi rasa takutnya. Bukan petarung terbaik, tapi rela melakukan apa saja demi Ireena. Biasa memakai pedang keluarga Indirovich. Menyuruh kita menemui Danica di Vallaki. Sudah menduga soal Doru dan tidak menyalahkan kita. Melepas Ireena pergi bersama kita, tapi tetap tinggal menjaga desa. Satu-satunya kuda di desa miliknya." },
     { name: "Father Donavich", role: "Pendeta Lathander di gereja di atas bukit", status: "dead", fate: "Menggantung diri di tali lonceng gerejanya, sesi 8.", img: "img/donavich.png", token: true,
-      text: "Ayah Doru. Menyembunyikan Doru di ruang bawah tanah gereja setelah anaknya pulang dari utara, dan meminta kita membantu anaknya. Doanya tidak lagi didengar, dan ia tidak pernah merapal mantra. Mengaku membiarkan Doru pergi, menolak bujukan kita, dan menawarkan 100 gp donasi warga yang kita tolak. Meminta kita tidak melaporkannya pada Ismark." },
+      text: "Ayah Doru. Menyembunyikan Doru di ruang bawah tanah gereja setelah anaknya pulang dari utara, dan meminta kita membantu anaknya. Doanya tidak lagi didengar, dan ia tidak pernah merapal mantra. Mengaku membiarkan Doru pergi, menolak bujukan kita, dan menawarkan 100 gp donasi warga yang kita tolak. Meminta kita tidak melaporkannya pada Ismark. Dulu setiap pagi memercikkan air suci ke pintu-pintu rumah warga." },
     { name: "Doru", role: "Putra Father Donavich", status: "dead", img: "img/doru.webp", placeholder: true, fate: "Dibunuh Jayn di ruang bawah tanah gereja, sesi 8.",
-      text: "Teman masa kecil Ireena dan Parriwimple. Setahun lalu pergi ke utara bersama anak-anak muda desa, ikut pemberontakan yang dibawa seorang pedagang. Hanya ia yang pulang, sebagai mayat hidup yang tubuhnya masih segar, dengan banyak bekas gigitan di lengan. Kata terakhirnya, tanpa suara: stop, please, father." },
+      text: "Teman masa kecil Ireena dan Parriwimple. Setahun lalu pergi ke utara bersama anak-anak muda desa, ikut pemberontakan yang dibawa seorang pedagang. Hanya ia yang pulang, sebagai mayat hidup yang tubuhnya masih segar, dengan banyak bekas gigitan di lengan. Pulang sekitar tiga bulan sebelum kita datang. Kata terakhirnya, tanpa suara: stop, please, father. Pedang peraknya, berukiran \"Donavich, my father\", sekarang dipegang Dan Garr." },
     { name: "Danica", role: "Di Vallaki, belum kita temui",
       text: "Ismark menyuruh kita menemuinya di Vallaki. Belum diketahui siapa dia, dan apakah dia salah satu dari dua pendeta kuat yang disebut." },
     { name: "Mary", role: "Warga desa Barovia", img: "img/mary.webp", placeholder: true,
@@ -291,13 +345,21 @@ Kata DM, membunuh Doru adalah pilihan besar yang akan berdampak ke cerita nanti,
     { name: "Seriach, Sykane, dan Zantras", role: "Tiga kehadiran yang ditangkap Divine Sense",
       text: "Ditemukan di ruangan jasad Kolyan. Seriach adalah hellhound, Sykane berada di balik cermin. Satu menginginkan jiwa, satu menginginkan kepala, satu adalah kingmaker. Berasal dari domain yang sama tapi saling bermusuhan." },
     { name: "Pedagang perempuan", role: "Rival Jayn, belum kita temui di Barovia",
-      text: "Muncul dalam penglihatan di gereja. Ditemani orang Vistani dan seorang pelayan laki-laki, ia membawa Doru dan anak-anak muda desa ke utara setahun lalu. Namanya belum dicatat." },
+      text: "Muncul dalam penglihatan di gereja. Ditemani orang Vistani dan seorang pelayan laki-laki, ia membawa Doru dan anak-anak muda desa ke utara setahun lalu. Menurut surat Henric, ia sekarang membuka toko di alun-alun Vallaki atas namanya sendiri, membeli perbekalan untuk celah gunung di utara, dan setiap malam bicara dengan \"the Kingmaker\". Ia mengambil sesuatu dari keluarga Jayn. Namanya belum dicatat." },
+    { name: "Henric", role: "Pemegang buku pedagang perempuan, di Vallaki",
+      text: "Mengirim surat kepada Jayn lewat Bildrath setahun lalu, ditandatangani \"H.\". Ikut membawa Doru ke utara. Katanya ia bersama pedagang itu, tapi jangan percaya separuh pertama kalimat itu. Datangi tokonya lewat belakang saat tutup dan minta \"the second ledger\"." },
+    { name: "Arrigal", role: "Orang Vistani, belum kita temui",
+      text: "Ikut rombongan yang membawa Doru ke utara. Menurut Henric, orang-orangnya mengawasi toko pedagang perempuan di Vallaki." },
+    { name: "Henrik van der Voort", role: "Pembuat peti mati di Vallaki, belum kita temui",
+      text: "Berutang 180 gp kepada Bildrath untuk alat, paku, dan upah. Kita diminta menagihnya dan menyerahkan uangnya ke gereja di Vallaki. Bukan Henric yang menulis surat." },
+    { name: "Strahd von Zarovich dan Rahadin", role: "Penguasa tanah ini dan tangan kanannya, belum kita temui",
+      text: "Disebut Bildrath. Keluarga von Zarovich menguasai Barovia, dan Rahadin adalah tangan kanan Lord Strahd. Di Vallaki, Rahadin juga disebut \"pointy ears\". Kata Bildrath: jangan cari masalah dengan mereka." },
     { name: "Bildrath Cantemir", role: "Pemilik toko", img: "img/bildrath.webp",
-      text: "Pemilik toko serba ada di desa, mengisi dagangannya dengan barang dari mayat. Baginya, yang hidup berhak mengambil apa pun yang ditinggalkan orang mati. Licik dalam tawar-menawar dan meraup untung dari kepanikan warga. Membayar kita untuk membunuh Doru. Sekarang di pihak kita, dan bisa memberi imbalan dan informasi." },
+      text: "Pemilik toko serba ada di desa, mengisi dagangannya dengan barang dari mayat. Baginya, yang hidup berhak mengambil apa pun yang ditinggalkan orang mati. Licik dalam tawar-menawar dan meraup untung dari kepanikan warga. Membayar 100 gp untuk kematian Doru, lalu memberi kita pedang perak Doru, dua botol air suci terakhir di desa, surat dari Henric, dan surat utang Henrik van der Voort. Ternyata selama ini ia berjaga di depan gereja supaya Doru tidak lepas, dan sengaja dibenci supaya kesalahan jatuh padanya. Hancur mendengar kematian Donavich, sahabatnya." },
     { name: "Parriwimple", role: "Sepupu Bildrath", img: "img/parriwimple.webp",
-      text: "Besar, kuat, dan pendiam. Baru bergerak kalau disuruh, dan menuruti Bildrath nyaris tanpa bertanya, sering tanpa tahu alasannya. Teman bermain Doru dan Ireena sejak kecil." },
+      text: "Besar, kuat, dan pendiam. Baru bergerak kalau disuruh, dan menuruti Bildrath nyaris tanpa bertanya, sering tanpa tahu alasannya. Teman bermain Doru dan Ireena sejak kecil. Menahan pedang Ireena dengan tangannya supaya Jayn tidak terluka, dan membujuknya ikut kita. Belum mengerti bahwa Doru sudah tiada. Tinggal di desa." },
     { name: "Alenka", role: "Vistani, Blood of the Vine", img: "img/alenka.webp",
-      text: "Salah satu dari tiga wanita yang menyambut kita di kedai dengan cerita dan aroma manis. Tidak suka pada Ismark maupun Bildrath." },
+      text: "Salah satu dari tiga wanita Vistani yang menyambut kita di kedai dengan cerita dan aroma manis. Tidak suka pada Ismark maupun Bildrath. Kita belum pernah bertanya siapa mereka." },
     { name: "Mirabel", role: "Vistani, Blood of the Vine", img: "img/mirabel.webp",
       text: "Yang kedua dari tiga wanita itu. Sambutan yang sama hangatnya, dendam yang sama pada Ismark dan Bildrath." },
     { name: "Sorvia", role: "Vistani, Blood of the Vine", img: "img/sorvia.webp",
