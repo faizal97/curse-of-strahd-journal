@@ -6,11 +6,12 @@ window.INVENTORY = {
 
   // Quest items and things the whole party should know about
   shared: [
-    { item: "Surat jalan dari meja Kolyan", holder: "Pemegang belum dicatat", note: "Berisi nama-nama yang dikenali salah satu dari kita. Mungkin berguna di Vallaki." },
-    { item: "Barang lain dari meja Kolyan", holder: "Belum dicatat", note: "Jurnal menyebut ada barang lain yang disembunyikan. Catat apa saja isinya." },
+    { item: "Surat jalan dari meja Kolyan", holder: "Tertinggal di rumah burgomaster", note: "Disepakati di akhir sesi 6. Isinya: dua pedagang, \"Lady … de Waite\" dan \"Henrik …\", dengan tiga gerobak Vistani dari Neverwinter ke Vallaki lewat Old Svalich Road, cukai lunas, bersegel Kolyan. Izin seperti ini biasanya bernilai 500 sampai 600 gp. Segelnya sengaja tidak diambil." },
+    { item: "Barang lain dari meja Kolyan", holder: "Belum dicatat", note: "Pembuka surat perak (5 gp), satu potion of healing (2d4+2), kantong pajak bulan ini (18 sp), peta buatan tangan (Vallaki sekitar 5 jam, Krezk sekitar 14 jam), buku pajak, buku doa Morninglord, dan surat-surat pesanan barang dari Vallaki. Jayn mengambil minuman kerasnya. Siapa yang mengambil sisanya belum dicatat." },
     { item: "Pedang keluarga Indirovich", holder: "Ismark", note: "Pedang yang biasa dipakai Ismark." },
-    { item: "Pedang cadangan, hadiah dari Kolyan", holder: "Belum dicatat", note: "Belum diketahui di mana sekarang." },
-    { item: "Air suci dari gereja", holder: "Jayn dan Bromli", note: "Jayn membasuh kedua dagger-nya dengan air suci melawan Doru. Bromli masih membawa air suci di waterskin. Sisa jumlahnya belum dicatat." },
+    { item: "Pedang cadangan, hadiah dari Kolyan", holder: "Belum dicatat", note: "Rak pedang di kamar Ismark punya dua tempat, dan satunya kosong. Belum diketahui di mana pedangnya." },
+    { item: "Sisa bayaran Ismark, 150 gp", holder: "Ireena", note: "Ismark menjanjikan 300 gp untuk membawa Ireena pergi. 150 gp sudah dibayar di muka; sisanya dibayar Ireena setibanya di Vallaki atau Krezk." },
+    { item: "Air suci dari gereja", holder: "Bromli, Dan Garr, dan Jayn", note: "Dari tong milik Father Donavich di toko Bildrath (sesi 3). Bromli mengisi waterskin-nya dan pernah meminumnya, efeknya belum diketahui. Dan Garr mengisi satu botol kosong dan membasuh sarung tangan serta sepatunya. Sebotol ditekankan ke luka leher Kolyan dan ikut dikubur. Jayn membasuh kedua dagger-nya melawan Doru. Sisa jumlahnya belum dicatat." },
     { item: "2 botol air suci dari Bildrath", holder: "Belum dicatat", note: "Yang terakhir di desa Barovia. Botol ketiga sudah disiramkan ke leher Duff." },
     { item: "Short sword perak milik Doru", holder: "Dan Garr", note: "Berukiran \"Donavich, my father\". Kira-kira 110 gp. Serigala dan yang lebih besar membenci perak." },
     { item: "Surat dari Henric dan sebuah kunci", holder: "Jayn", note: "Dititipkan lewat Bildrath setahun lalu. Toko di alun-alun Vallaki: datang ke belakang saat tutup, minta \"the second ledger\". Kunci membuka kotak di bawah konter." },
@@ -51,7 +52,7 @@ window.INVENTORY = {
     jayn: {
       gp: 160,
       items: [
-        ["Dagger", 2, "Bisa dilempar. Dibasuh air suci melawan Doru"], ["Bawang putih", "?", "Diambil sebelum sesi 8, sebagian sudah dimakan. Jumlahnya belum dicatat"], ["Leather armor", 1], ["Thieves' tools", 2, "Tercatat dua kali di sheet"],
+        ["Dagger", 2, "Bisa dilempar. Dibasuh air suci melawan Doru"], ["Bawang putih", "?", "Diambil sebelum sesi 8, sebagian sudah dimakan. Jumlahnya belum dicatat"], ["Kompas", 1, "Jatuh dari Bromli di sesi 1. Tidak bekerja dengan benar di hutan Barovia"], ["Garpu perak", 3, "Dari ruang makan rumah burgomaster, sesi 4"], ["Leather armor", 1], ["Thieves' tools", 2, "Tercatat dua kali di sheet"],
         ["Disguise kit", 1], ["Deck of marked cards", 1], ["Fine clothes", 1], ["Pouch", 1]
       ]
     },

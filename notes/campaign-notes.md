@@ -165,3 +165,15 @@ Ireena tapped Bromli; long rest; mirror figure; Divine Sense found Seriach (hell
 - DM epilogue (characters don't know): Ismark found Donavich, Feather Fall onto the altar. Bildrath took the blame, shop looted for villagers, stoned, survived. He loved Donavich's wife. Village has no cleric. Parriwimple alone in the fields with a Morninglord symbol and the rose. Barovia arc complete.
 - Level 4 for all. Sheets (4 Dec): Duff 32 HP, ASI +2 Str (18). Bromli 33 HP, Slasher feat (Str 18). Dan Garr 27 HP, ASI (Wis 9 -> 11). Jayn and Cha Garr not yet.
 - Next session: Thu 10 Dec 2026, 21:00.
+
+## Earlier sessions from players' stream recordings (checked 4 Dec 2026)
+
+- Streams map to: 17 Sep = S1, 1 Oct = S3, 9 Oct = S4 (cut off mid-raven talk), 15 Oct = S5, 22 Oct = S6. No recording of S2 or S7. Dates fixed on the site: S3 1 Okt, S4 9 Okt, S5 15 Okt.
+- Duff joined in S4 (dinner at the burgomaster's), not S5. Cha Garr and Dan Garr are siblings. Dan Garr's stew poisoned Duff and Cha Garr (-2 checks/saves 24 h).
+- Seriach "the hellhound whisperer", Sykane "the soul hunger", Zantras "the king's maker". Type unknown. We are always watched; can't stealth from them; contacting them needs a high-level spell + 500 gp.
+- Kolyan's desk: silver letter opener 5 gp, potion of healing, tax pouch 18 sp, hand map (Vallaki ~5 h, Krezk ~14 h), seal + writ in hidden drawer, ledgers, Morninglord prayer book, letters ordering goods from Vallaki. Writ: two merchants "Lady ... de Waite" and "Henrik ..." with 3 Vistani wagons, Neverwinter to Vallaki via Old Svalich Road. Writ left behind (S6).
+- Ismark: 300 gp to take Ireena (150 paid, 150 from Ireena on arrival). Owes Bildrath 10 gp. Villagers call him "the lesser".
+- Vistani women (S3): merchant family, own the tavern, camp by a lake. Sorvia 31, Mirabel 40. Bartender Arik.
+- Mary's daughter Gertruda, 17-18, missing two weeks. Danica = Danika Martikov, winemaker family.
+- Raven (S6): someone watched from an upstairs window; a woman/girl ran into the western forest. 7-9 ravens follow for one ration. Tall stooped figure in the fog at Kolyan's burial.
+- Jayn: compass (from Bromli, S1), 3 silver forks (S4). S1: one wolf bled black.
